@@ -11,5 +11,6 @@ export function appLink(query: string): string | null {
 export const PANEL_LINKS = {
   findTherapist: appLink('vitrine=psicologos'),
   login: appLink('entrar'),
-  registerPatient: appLink('cadastro=paciente')
+  registerPatient: appLink('cadastro=paciente'),
+  registerTherapist: appLink('cadastro=psicologo')
 };

@@ -4,10 +4,10 @@ import {
   Video,
   FileCheck2,
   Sparkles,
-  ArrowRight,
   CheckCircle2,
   Lock
 } from 'lucide-react';
+import { AudiencePaths } from './AudiencePaths';
 
 interface HeroProps {
   onOpenDemo: () => void;
@@ -18,7 +18,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDemo, onExploreSimulator }) =>
   const [signedState, setSignedState] = useState(false);
 
   return (
-    <section className="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden bg-gradient-to-b from-teal-50/40 via-white to-slate-50/50">
+    <section className="relative pt-28 pb-20 md:pt-32 md:pb-28 overflow-hidden bg-gradient-to-b from-teal-50/40 via-white to-slate-50/50">
       {/* Subtle Background Glows */}
       <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[450px] bg-gradient-to-tr from-teal-200/30 via-emerald-100/20 to-indigo-100/30 rounded-full blur-3xl pointer-events-none -z-10" />
       <div className="absolute top-10 right-10 w-72 h-72 bg-teal-300/10 rounded-full blur-2xl pointer-events-none -z-10" />
@@ -52,8 +52,11 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDemo, onExploreSimulator }) =>
               <strong className="text-slate-900 font-semibold">sem gravação</strong>, prontuário cifrado e nenhuma nota registrada sem a sua revisão.
             </p>
 
+            {/* Um caminho para cada público */}
+            <AudiencePaths onOpenDemo={onOpenDemo} onExploreSimulator={onExploreSimulator} />
+
             {/* Quick Proof Badges */}
-            <div className="flex flex-wrap items-center justify-center lg:justify-start gap-y-2 gap-x-5 text-xs text-slate-600 pt-1 font-medium">
+            <div className="flex flex-wrap items-center justify-center lg:justify-start gap-y-2 gap-x-5 text-xs text-slate-600 font-medium">
               <div className="flex items-center gap-1.5">
                 <CheckCircle2 className="w-4 h-4 text-teal-600" />
                 <span>Você revisa tudo o que a IA escreve</span>
@@ -67,33 +70,6 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDemo, onExploreSimulator }) =>
                 <span>Documentos com validação por QR Code</span>
               </div>
             </div>
-
-            {/* Action Buttons */}
-            <div className="pt-4 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
-              <button
-                onClick={onOpenDemo}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-semibold text-base shadow-lg shadow-teal-600/25 hover:shadow-teal-600/35 transition-all duration-200 active:scale-98 group cursor-pointer"
-              >
-                <span>Solicitar Demonstração Gratuita</span>
-                <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
-              </button>
-
-              <button
-                onClick={onExploreSimulator}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white hover:bg-slate-50 text-slate-800 font-semibold text-base border border-slate-200 shadow-xs hover:border-slate-300 transition-all duration-200 cursor-pointer"
-              >
-                <Sparkles className="w-4 h-4 text-teal-600" />
-                <span>Testar Simulador de IA</span>
-              </button>
-
-              <a
-                href="#agendamento-online"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-teal-50 hover:bg-teal-100/80 text-teal-800 font-semibold text-base border border-teal-200 shadow-xs transition-all duration-200 cursor-pointer"
-              >
-                <span>Encontrar Psicólogo</span>
-              </a>
-            </div>
-
 
             {/* Fatos do produto (sem métricas de uso que ainda não temos) */}
             <div className="pt-4 flex items-center justify-center lg:justify-start gap-6 border-t border-slate-200/70">
