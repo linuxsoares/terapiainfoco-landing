@@ -5,11 +5,21 @@ import {
   Search, 
   AlertCircle, 
   Lock, 
-  FileCheck2
+  FileCheck2,
+  Building2,
+  GraduationCap,
+  Users
 } from 'lucide-react';
 
 import type { ValidateDocumentResponse } from '../shared';
 import { landingApi } from '../services/api';
+
+// Quem costuma receber documentos psicológicos e precisa confiar neles
+const AUDIENCES = [
+  { icon: Building2, title: 'Empresas e RH', text: 'Confirme atestados e declarações de comparecimento antes de abonar uma falta.' },
+  { icon: GraduationCap, title: 'Escolas', text: 'Confira relatórios e declarações entregues pela família do aluno.' },
+  { icon: Users, title: 'Pacientes e famílias', text: 'Mostre a quem recebe o documento que ele foi emitido por um psicólogo com CRP.' }
+];
 
 export const ValidationPortal: React.FC = () => {
   const [tokenInput, setTokenInput] = useState('');
@@ -63,9 +73,25 @@ export const ValidationPortal: React.FC = () => {
             Validação Pública de Documentos
           </h2>
           <p className="mt-3 text-sm text-slate-600 leading-relaxed">
-            Consulte a autenticidade de Atestados, Declarações, Relatórios e Laudos Psicológicos emitidos através do QR Code ou inserindo o código verificador.
+            Todo atestado, declaração, relatório ou laudo emitido pelo TerapiaInFoco traz um QR Code e um código verificador. Quem recebe o documento confere aqui, sem login, se ele é autêntico.
           </p>
         </div>
+
+        {/* Para quem a validação serve */}
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-8">
+          {AUDIENCES.map(({ icon: Icon, title, text }) => (
+            <div key={title} className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+              <div className="flex items-center gap-2 text-sm font-bold text-slate-900">
+                <Icon className="w-4 h-4 text-teal-600" />
+                {title}
+              </div>
+              <p className="mt-1.5 text-xs text-slate-600 leading-relaxed">{text}</p>
+            </div>
+          ))}
+        </div>
+        <p className="max-w-2xl mx-auto mb-8 text-center text-xs text-slate-500 leading-relaxed">
+          A consulta mostra quem emitiu (nome e CRP), o tipo e a data do documento e as iniciais do paciente. O conteúdo clínico nunca aparece.
+        </p>
 
         {/* Barra de Pesquisa por Token */}
         <div className="max-w-xl mx-auto mb-10">

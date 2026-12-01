@@ -182,6 +182,13 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenDemo }) => {
               Laudos e Documentos CFP
             </a>
             <a
+              href="#validar"
+              onClick={() => setMobileMenuOpen(false)}
+              className="block py-2 text-sm font-medium text-slate-700 hover:text-teal-600"
+            >
+              Validar Documento
+            </a>
+            <a
               href="#calculadora"
               onClick={() => setMobileMenuOpen(false)}
               className="block py-2 text-sm font-medium text-slate-700 hover:text-teal-600"
