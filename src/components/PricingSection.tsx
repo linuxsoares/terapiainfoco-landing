@@ -1,14 +1,12 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { Check, Sparkles, ShieldCheck, ArrowRight } from 'lucide-react';
-import { PRICING_PLANS } from '../data/rfcData';
+import { PRICING_EXTRA_SESSION, PRICING_INCLUDED, PRICING_PLANS } from '../data/rfcData';
 
 interface PricingProps {
   onOpenDemo: () => void;
 }
 
 export const PricingSection: React.FC<PricingProps> = ({ onOpenDemo }) => {
-  const [billingCycle, setBillingCycle] = useState<'monthly' | 'annual'>('annual');
-
   return (
     <section id="precos" className="py-24 bg-slate-50 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -21,50 +19,21 @@ export const PricingSection: React.FC<PricingProps> = ({ onOpenDemo }) => {
           </div>
 
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight">
-            Planos Sob Medida Para Sua Prática Clínica
+            Pague pelo que usa de IA, o resto é ilimitado
           </h2>
 
           <p className="text-slate-600 text-base sm:text-lg">
-            Comece com 14 dias de teste gratuito, sem necessidade de cartão de crédito no cadastro.
+            Todos os planos têm os mesmos recursos. O que muda é quantas sessões por mês usam transcrição e rascunho da evolução com IA. Teste grátis por 14 dias, sem cartão.
           </p>
-
-          {/* Billing Switch */}
-          <div className="pt-4 flex items-center justify-center gap-3">
-            <button
-              onClick={() => setBillingCycle('monthly')}
-              className={`px-4 py-2 rounded-xl text-sm font-bold transition-all cursor-pointer ${
-                billingCycle === 'monthly'
-                  ? 'bg-slate-900 text-white shadow-sm'
-                  : 'bg-white text-slate-600 hover:text-slate-900 border border-slate-200'
-              }`}
-            >
-              Mensal
-            </button>
-            <button
-              onClick={() => setBillingCycle('annual')}
-              className={`px-4 py-2 rounded-xl text-sm font-bold transition-all cursor-pointer flex items-center gap-2 ${
-                billingCycle === 'annual'
-                  ? 'bg-teal-600 text-white shadow-sm'
-                  : 'bg-white text-slate-600 hover:text-slate-900 border border-slate-200'
-              }`}
-            >
-              <span>Anual</span>
-              <span className="px-2 py-0.5 rounded-full bg-teal-200 text-teal-900 text-[10px] font-extrabold uppercase">
-                2 Meses Grátis
-              </span>
-            </button>
-          </div>
         </div>
 
         {/* Pricing Cards Grid */}
-        <div className="mt-14 grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+        <div className="mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
           {PRICING_PLANS.map((plan) => {
-            const price = billingCycle === 'annual' ? plan.annualPrice : plan.monthlyPrice;
-
             return (
               <div
                 key={plan.id}
-                className={`relative flex flex-col justify-between rounded-3xl p-8 transition-all duration-300 ${
+                className={`relative flex flex-col justify-between rounded-3xl p-6 transition-all duration-300 ${
                   plan.popular
                     ? 'bg-white border-2 border-teal-500 shadow-2xl shadow-teal-500/15 md:-translate-y-2'
                     : 'bg-white/80 border border-slate-200 shadow-sm hover:border-slate-300'
@@ -87,16 +56,14 @@ export const PricingSection: React.FC<PricingProps> = ({ onOpenDemo }) => {
                   <div className="pt-2 pb-4 border-b border-slate-100">
                     <div className="flex items-baseline gap-1">
                       <span className="text-sm font-semibold text-slate-500">R$</span>
-                      <span className="text-4xl sm:text-5xl font-black text-slate-950 tracking-tight">
-                        {price}
+                      <span className="text-4xl font-black text-slate-950 tracking-tight">
+                        {plan.price}
                       </span>
                       <span className="text-xs text-slate-500 font-medium">/ mês</span>
                     </div>
-                    {billingCycle === 'annual' && (
-                      <p className="text-[11px] text-teal-700 font-semibold mt-1">
-                        Faturado anualmente (Economia de R$ {(plan.monthlyPrice - plan.annualPrice) * 12}/ano)
-                      </p>
-                    )}
+                    <p className="text-sm text-teal-700 font-bold mt-2">
+                      {plan.aiSessions} sessões com IA por mês
+                    </p>
                   </div>
 
                   {/* Features List */}
@@ -133,6 +100,35 @@ export const PricingSection: React.FC<PricingProps> = ({ onOpenDemo }) => {
               </div>
             );
           })}
+        </div>
+
+        {/* Included in every plan */}
+        <div className="mt-12 max-w-4xl mx-auto rounded-3xl bg-white border border-slate-200 p-6 sm:p-8">
+          <p className="text-xs font-bold text-slate-800 uppercase tracking-wider text-center">
+            Incluído em todos os planos
+          </p>
+          <div className="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-3">
+            {PRICING_INCLUDED.map((item) => (
+              <div key={item} className="flex items-start gap-2.5 text-xs text-slate-600">
+                <Check className="w-4 h-4 text-teal-600 shrink-0 mt-0.5" />
+                <span className="leading-snug">{item}</span>
+              </div>
+            ))}
+          </div>
+          <div className="mt-6 pt-5 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs text-slate-600">
+            <p>
+              <span className="font-bold text-slate-800">Acabou a cota?</span> A sessão segue normalmente, sem IA.
+              Se quiser, use sessões avulsas com IA por R$ {PRICING_EXTRA_SESSION} cada.
+            </p>
+            <p>
+              <span className="font-bold text-slate-800">Teste grátis:</span> 14 dias com até 5 sessões com IA,
+              sem cartão de crédito.
+            </p>
+            <p>
+              <span className="font-bold text-slate-800">Clínicas:</span> cada psicólogo escolhe o próprio plano.
+              Fale com a gente para juntar a equipe em uma conta.
+            </p>
+          </div>
         </div>
 
         {/* Security and migration footer badge */}

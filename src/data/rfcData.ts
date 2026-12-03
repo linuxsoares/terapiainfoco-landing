@@ -370,65 +370,76 @@ export const FAQS = [
   }
 ];
 
+/** Recursos incluídos em todos os planos; os planos mudam só a cota de sessões com IA. */
+export const PRICING_INCLUDED = [
+  'Agenda, pacientes e prontuário ilimitados',
+  'Sala de teleconsulta própria com sala de espera',
+  'Prontuário eletrônico imutável (CFP nº 001/2009)',
+  'Atestados, laudos e declarações (CFP nº 006/2019) com validação por QR Code',
+  'Portal do paciente e lembretes automáticos por e-mail',
+  'Página pública na busca de psicólogos',
+  'Prontuário e dados do paciente cifrados',
+  'Sessões sem IA ilimitadas'
+];
+
+/** Preço da sessão com IA além da cota do plano. */
+export const PRICING_EXTRA_SESSION = '2,50';
+
 export const PRICING_PLANS = [
   {
-    id: 'starter',
-    name: 'Autônomo',
-    tagline: 'Ideal para quem está iniciando a prática clínica privada',
-    monthlyPrice: 119,
-    annualPrice: 95,
+    id: 'inicial',
+    name: 'Inicial',
+    tagline: 'Para quem está começando a prática clínica',
+    price: '39,90',
+    aiSessions: 15,
     popular: false,
     features: [
-      'Até 40 sessões por mês',
-      'Sala de teleconsulta própria com link automático',
-      'Transcrição com IA (20 horas/mês)',
-      'Rascunho da evolução clínica revisado por você',
-      'Prontuário eletrônico imutável (CFP nº 001/2009)',
-      'Lembretes automáticos por e-mail',
-      'Página pública na busca de psicólogos, com ajuda da IA para escrever o perfil',
-      'Prontuário e dados do paciente cifrados',
-      'Suporte via chat prioritário'
+      'Transcrição ao vivo e rascunho da evolução revisado por você',
+      'Até ~4 pacientes por semana com IA'
     ],
-    cta: 'Começar Teste de 14 Dias'
+    cta: 'Começar teste grátis'
   },
   {
-    id: 'pro',
-    name: 'Pro Clínico',
-    tagline: 'Para psicólogos com agenda ativa e foco em produtividade',
-    monthlyPrice: 199,
-    annualPrice: 159,
+    id: 'essencial',
+    name: 'Essencial',
+    tagline: 'Para quem atende em meio período',
+    price: '69,90',
+    aiSessions: 35,
+    popular: false,
+    features: [
+      'Transcrição ao vivo e rascunho da evolução revisado por você',
+      'Sessão anterior à mão e pontos para retomar com IA',
+      'Até ~8 pacientes por semana com IA'
+    ],
+    cta: 'Começar teste grátis'
+  },
+  {
+    id: 'profissional',
+    name: 'Profissional',
+    tagline: 'Para psicólogos com agenda ativa',
+    price: '99,90',
+    aiSessions: 60,
     popular: true,
-    badge: 'Recomendado',
+    badge: 'Mais escolhido',
     features: [
-      'Sessões ilimitadas',
-      'Teleconsulta ilimitada com sala de espera',
-      'Transcrição com IA ilimitada',
-      'Rascunho avançado da evolução com comparação entre sessões',
+      'Transcrição ao vivo e rascunho da evolução revisado por você',
       'Sessão anterior à mão, check-in do paciente e pontos para retomar com IA',
-      'Emissão de Atestados, Laudos e Declarações (CFP 006/2019)',
-      'Assinatura eletrônica com validação por QR Code',
-      'Guarda legal de 20 anos e pedidos de exclusão LGPD',
-      'Histórico de acessos à prova de alteração',
-      'Suporte VIP via WhatsApp dedicado'
+      'Até ~15 pacientes por semana com IA'
     ],
-    cta: 'Garantir Desconto de Lançamento'
+    cta: 'Começar teste grátis'
   },
   {
-    id: 'clinic',
-    name: 'Clínicas & Espaços',
-    tagline: 'Para consultórios compartilhados, clínicas multidisciplinares e equipes',
-    monthlyPrice: 389,
-    annualPrice: 310,
+    id: 'agenda-cheia',
+    name: 'Agenda Cheia',
+    tagline: 'Para quem atende em tempo integral',
+    price: '159,90',
+    aiSessions: 100,
     popular: false,
     features: [
-      'Múltiplos terapeutas com isolamento criptográfico por CRP',
-      'Gestão unificada de agenda e secretária virtual',
-      'Controle das salas de teleconsulta da equipe',
-      'Painel de compliance e DPO com logs de auditoria',
-      'Relatórios gerenciais e exportação fiscal padronizada',
-      'Treinamento de equipe e onboarding assistido',
-      'Gerente de conta dedicado'
+      'Transcrição ao vivo e rascunho da evolução revisado por você',
+      'Sessão anterior à mão, check-in do paciente e pontos para retomar com IA',
+      'Até ~25 pacientes por semana com IA'
     ],
-    cta: 'Falar com Consultor de Clínicas'
+    cta: 'Começar teste grátis'
   }
 ];
