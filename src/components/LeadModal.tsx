@@ -68,7 +68,7 @@ export const LeadModal: React.FC<LeadModalProps> = ({ isOpen, onClose }) => {
                 Experimente o TerapiaInFoco em Primeira Mão
               </h3>
               <p className="text-xs sm:text-sm text-slate-600">
-                Preencha seus dados para receber um convite VIP com 30 dias de uso ilimitado de IA e teleconsulta própria sem gravação.
+                Preencha seus dados para receber o acesso ao teste grátis de 14 dias, com teleconsulta própria sem gravação e até 5 sessões com IA.
               </p>
             </div>
 
