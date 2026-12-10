@@ -1,5 +1,6 @@
 import React from 'react';
-import { ShieldCheck, Lock } from 'lucide-react';
+import { Lock } from 'lucide-react';
+import { BrandMark } from './BrandMark';
 
 interface FooterProps {
   onOpenDemo: () => void;
@@ -16,9 +17,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenDemo }) => {
           {/* Brand & Mission (2 cols) */}
           <div className="lg:col-span-2 space-y-4">
             <div className="flex items-center gap-3">
-              <div className="w-9 h-9 rounded-xl bg-gradient-to-tr from-teal-600 to-emerald-400 flex items-center justify-center text-white shadow-md shadow-teal-500/20">
-                <ShieldCheck className="w-5 h-5 text-white" />
-              </div>
+              <BrandMark className="w-9 h-9" onDark />
               <div>
                 <span className="text-xl font-bold tracking-tight text-white font-sans">
                   Terapia<span className="text-teal-400">InFoco</span>

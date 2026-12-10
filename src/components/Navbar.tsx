@@ -1,7 +1,8 @@
 import React, { useState, useEffect } from 'react';
-import { ShieldCheck, Sparkles, Menu, X, ArrowRight, Lock } from 'lucide-react';
+import { Sparkles, Menu, X, ArrowRight, Lock } from 'lucide-react';
 import { PANEL_LINKS } from '../config';
 import { ThemeToggle } from './ThemeToggle';
+import { BrandMark } from './BrandMark';
 
 interface NavbarProps {
   onOpenDemo: () => void;
@@ -31,9 +32,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenDemo }) => {
         <div className="flex items-center justify-between gap-6">
           {/* Logo */}
           <a href="#" className="flex items-center gap-3 group shrink-0">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-teal-600 via-teal-500 to-emerald-400 flex items-center justify-center text-white shadow-md shadow-teal-500/20 group-hover:scale-105 transition-transform duration-200">
-              <ShieldCheck className="w-6 h-6 text-white" />
-            </div>
+            <BrandMark className="w-10 h-10 group-hover:scale-105 transition-transform duration-200" />
             <div>
               <div className="flex items-center gap-2">
                 <span className="text-xl font-bold tracking-tight text-slate-900 font-sans">
