@@ -125,25 +125,25 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDemo, onExploreSimulator }) =>
                     <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
                     Falas Identificadas
                   </span>
-                  <p className="text-[10px] text-slate-400 mt-0.5">Consentimento OK</p>
+                  <p className="text-xs text-slate-400 mt-0.5">Consentimento OK</p>
                 </div>
               </div>
 
               {/* Diarization Snippet preview */}
               <div className="bg-slate-50/80 rounded-xl p-3 border border-slate-100 space-y-2 text-xs">
                 <div className="flex items-start gap-2">
-                  <span className="px-1.5 py-0.5 rounded bg-teal-100 text-teal-800 font-bold text-[10px] shrink-0">
+                  <span className="px-1.5 py-0.5 rounded bg-teal-100 text-teal-800 font-bold text-[11px] shrink-0">
                     TERAPEUTA
                   </span>
-                  <p className="text-slate-600 text-[11px]">
+                  <p className="text-slate-600 text-xs">
                     "Como você tem modulado a respiração diafragmática nas reuniões?"
                   </p>
                 </div>
                 <div className="flex items-start gap-2">
-                  <span className="px-1.5 py-0.5 rounded bg-indigo-100 text-indigo-800 font-bold text-[10px] shrink-0">
+                  <span className="px-1.5 py-0.5 rounded bg-indigo-100 text-indigo-800 font-bold text-[11px] shrink-0">
                     PACIENTE
                   </span>
-                  <p className="text-slate-600 text-[11px]">
+                  <p className="text-slate-600 text-xs">
                     "Consegui pausar por 3 minutos antes da apresentação. A taquicardia baixou e não travei..."
                   </p>
                 </div>
@@ -156,12 +156,12 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDemo, onExploreSimulator }) =>
                     <Sparkles className="w-3.5 h-3.5 text-teal-600" />
                     <span>Rascunho da evolução gerado por IA</span>
                   </div>
-                  <span className="text-[10px] text-teal-700 font-medium bg-teal-100/70 px-2 py-0.5 rounded">
+                  <span className="text-[11px] text-teal-700 font-medium bg-teal-100/70 px-2 py-0.5 rounded">
                     Para sua revisão
                   </span>
                 </div>
 
-                <div className="space-y-1.5 text-[11px] text-slate-700">
+                <div className="space-y-1.5 text-xs text-slate-700">
                   <p>
                     <strong className="text-slate-900 font-semibold">S (Subjetivo):</strong> Paciente relata remissão das crises de pânico ocupacionais após manejo da respiração 4-7-8.
                   </p>
@@ -179,7 +179,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDemo, onExploreSimulator }) =>
 
               {/* Security & Action Footer */}
               <div className="pt-2 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-3">
-                <div className="flex items-center gap-1.5 text-[11px] text-slate-500">
+                <div className="flex items-center gap-1.5 text-xs text-slate-500">
                   <Lock className="w-3.5 h-3.5 text-emerald-600" />
                   <span>Prontuário cifrado</span>
                 </div>
@@ -202,7 +202,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDemo, onExploreSimulator }) =>
 
               {/* Floating Compliance Badge */}
               <div className="text-center pt-1">
-                <span className="text-[10px] text-slate-400 font-medium">
+                <span className="text-xs text-slate-400 font-medium">
                   🔒 Depois de selado, o registro não muda e fica guardado por 20 anos
                 </span>
               </div>

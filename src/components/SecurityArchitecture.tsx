@@ -50,7 +50,7 @@ export const SecurityArchitecture: React.FC = () => {
               key={idx}
               className="bg-slate-900/80 border border-slate-800 rounded-2xl p-4.5 space-y-2 relative group hover:border-teal-500/50 transition-colors"
             >
-              <div className="flex items-center justify-between text-[11px] font-mono text-teal-400">
+              <div className="flex items-center justify-between text-xs font-mono text-teal-400">
                 <span>{step.step}</span>
                 <Cpu className="w-3.5 h-3.5 text-slate-500 group-hover:text-teal-400 transition-colors" />
               </div>
@@ -61,7 +61,7 @@ export const SecurityArchitecture: React.FC = () => {
                 {step.desc}
               </p>
               <div className="pt-1">
-                <span className="text-[10px] font-semibold text-slate-500 uppercase tracking-wider">
+                <span className="text-[11px] font-semibold text-slate-500 uppercase tracking-wider">
                   {step.sub}
                 </span>
               </div>
@@ -165,11 +165,11 @@ export const SecurityArchitecture: React.FC = () => {
               <div className="bg-slate-950 rounded-2xl p-5 border border-slate-800 text-xs space-y-4">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pb-3 border-b border-slate-800">
                   <div>
-                    <span className="text-slate-500 block text-[11px]">Paciente:</span>
+                    <span className="text-slate-500 block text-xs">Paciente:</span>
                     <span className="text-white font-bold text-sm">Mariana Silva de Oliveira</span>
                   </div>
                   <div>
-                    <span className="text-slate-500 block text-[11px]">CPF:</span>
+                    <span className="text-slate-500 block text-xs">CPF:</span>
                     <span className="text-white font-mono">***.482.918-**</span>
                   </div>
                 </div>
@@ -202,7 +202,7 @@ export const SecurityArchitecture: React.FC = () => {
                   Como encontrar um paciente pelo CPF sem deixar o CPF legível no banco de dados? O sistema transforma o CPF em um código que não pode ser revertido:
                 </p>
                 <div className="pt-2">
-                  <label className="text-[11px] font-semibold text-slate-400 block mb-1">
+                  <label className="text-xs font-semibold text-slate-400 block mb-1">
                     Digite um CPF de Teste:
                   </label>
                   <input
@@ -216,13 +216,13 @@ export const SecurityArchitecture: React.FC = () => {
               </div>
 
               <div className="lg:col-span-7 bg-slate-950 p-4 rounded-xl border border-slate-800 space-y-2 font-mono text-xs">
-                <span className="text-slate-500 text-[11px]">
+                <span className="text-slate-500 text-xs">
                   // Código guardado no banco no lugar do CPF:
                 </span>
                 <div className="bg-slate-900 p-2.5 rounded border border-slate-800 text-teal-300 break-all text-[11px]">
                   {simulatedHash}
                 </div>
-                <p className="text-[11px] text-slate-400 font-sans">
+                <p className="text-xs text-slate-400 font-sans">
                   A busca compara códigos, não CPFs. Quem invadir o banco vê só o código e não consegue descobrir o CPF do paciente.
                 </p>
               </div>

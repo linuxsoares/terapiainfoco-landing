@@ -128,14 +128,14 @@ export const AiSoapSimulator: React.FC = () => {
                     {currentCase.name}
                   </h3>
                   <p className="text-xs text-teal-400 font-medium">{currentCase.approach}</p>
-                  <p className="text-[11px] text-slate-400">
+                  <p className="text-xs text-slate-400">
                     Sessão #{currentCase.sessionNumber} • {currentCase.duration} • {currentCase.date}
                   </p>
                 </div>
               </div>
 
               <div className="text-right">
-                <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-[10px] font-bold bg-emerald-950 text-emerald-300 border border-emerald-800">
+                <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-[11px] font-bold bg-emerald-950 text-emerald-300 border border-emerald-800">
                   <Lock className="w-3 h-3" />
                   Consentimento Ativo
                 </span>
@@ -160,7 +160,7 @@ export const AiSoapSimulator: React.FC = () => {
                     {isPlayingAudio ? '01:24 / 50:00' : '00:00 / 50:00'}
                   </span>
                 </div>
-                <span className="text-[11px] text-teal-400 flex items-center gap-1">
+                <span className="text-xs text-teal-400 flex items-center gap-1">
                   <span className={`w-2 h-2 rounded-full ${isPlayingAudio ? 'bg-emerald-400 animate-ping' : 'bg-slate-600'}`}></span>
                   Transcrição ao vivo (sem gravação)
                 </span>
@@ -191,7 +191,7 @@ export const AiSoapSimulator: React.FC = () => {
                   <Activity className="w-3.5 h-3.5 text-teal-400" />
                   Transcrição por participante
                 </h4>
-                <span className="text-[10px] text-slate-400 font-mono">Conexão criptografada</span>
+                <span className="text-xs text-slate-400 font-mono">Conexão criptografada</span>
               </div>
 
               <div className="space-y-2.5 max-h-64 overflow-y-auto pr-1 text-xs">
@@ -206,7 +206,7 @@ export const AiSoapSimulator: React.FC = () => {
                   >
                     <div className="flex items-center justify-between mb-1">
                       <span
-                        className={`text-[10px] font-extrabold px-1.5 py-0.5 rounded ${
+                        className={`text-[11px] font-extrabold px-1.5 py-0.5 rounded ${
                           item.speaker === 'TERAPEUTA'
                             ? 'bg-teal-800 text-teal-200'
                             : 'bg-indigo-900 text-indigo-200'
@@ -214,7 +214,7 @@ export const AiSoapSimulator: React.FC = () => {
                       >
                         {item.speaker === 'TERAPEUTA' ? 'DRA. VANESSA (TERAPEUTA)' : 'PACIENTE'}
                       </span>
-                      <span className="text-[10px] text-slate-500 font-mono">{item.time}</span>
+                      <span className="text-xs text-slate-500 font-mono">{item.time}</span>
                     </div>
                     <p className="leading-relaxed text-[12px] opacity-90">{item.text}</p>
                   </div>
@@ -299,7 +299,7 @@ export const AiSoapSimulator: React.FC = () => {
               <div className="space-y-4">
                 <div className="flex items-center justify-between text-xs text-slate-400">
                   <span>Edite livremente antes de assinar. A IA nunca assina pelo psicólogo.</span>
-                  <span className="flex items-center gap-1 text-slate-300 font-mono text-[11px]">
+                  <span className="flex items-center gap-1 text-slate-300 font-mono text-xs">
                     <Edit3 className="w-3 h-3 text-teal-400" />
                     Campos Editáveis
                   </span>
@@ -311,7 +311,7 @@ export const AiSoapSimulator: React.FC = () => {
                     <span className="text-xs font-extrabold text-teal-400 uppercase tracking-wider">
                       S — Subjetivo (Relato e Sentimentos do Paciente)
                     </span>
-                    <span className="text-[10px] text-slate-400 font-mono">CFP Res. 001/2009</span>
+                    <span className="text-xs text-slate-400 font-mono">CFP Res. 001/2009</span>
                   </div>
                   <textarea
                     rows={3}
@@ -327,7 +327,7 @@ export const AiSoapSimulator: React.FC = () => {
                     <span className="text-xs font-extrabold text-indigo-400 uppercase tracking-wider">
                       O — Objetivo (Observações Comportamentais & Afeto)
                     </span>
-                    <span className="text-[10px] text-slate-400 font-mono">Linguagem Descritiva</span>
+                    <span className="text-xs text-slate-400 font-mono">Linguagem Descritiva</span>
                   </div>
                   <textarea
                     rows={2}
@@ -343,7 +343,7 @@ export const AiSoapSimulator: React.FC = () => {
                     <span className="text-xs font-extrabold text-amber-400 uppercase tracking-wider">
                       A — Avaliação (Hipóteses Clínicas & Evolução Teórica)
                     </span>
-                    <span className="text-[10px] text-slate-400 font-mono">{currentCase.approach}</span>
+                    <span className="text-xs text-slate-400 font-mono">{currentCase.approach}</span>
                   </div>
                   <textarea
                     rows={2}
@@ -359,7 +359,7 @@ export const AiSoapSimulator: React.FC = () => {
                     <span className="text-xs font-extrabold text-emerald-400 uppercase tracking-wider">
                       P — Plano (Intervenções & Tarefas para a Próxima Sessão)
                     </span>
-                    <span className="text-[10px] text-slate-400 font-mono">Encaminhamentos</span>
+                    <span className="text-xs text-slate-400 font-mono">Encaminhamentos</span>
                   </div>
                   <textarea
                     rows={2}
@@ -407,12 +407,12 @@ export const AiSoapSimulator: React.FC = () => {
                       <Award className="w-4 h-4 text-emerald-400" />
                       Prontuário assinado — não pode mais ser alterado
                     </p>
-                    <p className="text-[11px] text-slate-400 font-mono">
+                    <p className="text-xs text-slate-400 font-mono">
                       Código de verificação: 7f8a9b22...c41e • Assinado às {new Date().toLocaleTimeString()} • CRP 06/142980
                     </p>
                   </div>
                 ) : (
-                  <p className="flex items-center gap-1 text-[11px]">
+                  <p className="flex items-center gap-1 text-xs">
                     <Info className="w-3.5 h-3.5 text-slate-400" />
                     Ao selar, o registro passa a ser somente leitura e fica guardado por 20 anos.
                   </p>

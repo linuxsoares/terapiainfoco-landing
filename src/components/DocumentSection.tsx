@@ -41,7 +41,7 @@ export const DocumentSection: React.FC = () => {
               onClick={() => setSelectedDocId(doc.id)}
               className={`px-3.5 sm:px-5 py-2.5 sm:py-3 rounded-xl font-bold text-sm transition-all cursor-pointer ${
                 selectedDocId === doc.id
-                  ? 'bg-purple-600 text-white shadow-lg shadow-purple-600/25 ring-2 ring-purple-500'
+                  ? 'bg-teal-700 text-white shadow-lg shadow-purple-600/25 ring-2 ring-purple-500'
                   : 'bg-white text-slate-700 hover:bg-slate-100 border border-slate-200'
               }`}
             >
@@ -123,7 +123,7 @@ export const DocumentSection: React.FC = () => {
               <h4 className="text-lg font-bold text-slate-900 tracking-tight font-serif pt-1">
                 {activeDoc.previewContent.title}
               </h4>
-              <p className="text-[11px] text-slate-500 italic">
+              <p className="text-xs text-slate-500 italic">
                 {activeDoc.previewContent.lawReference}
               </p>
             </div>
@@ -160,18 +160,18 @@ export const DocumentSection: React.FC = () => {
                 <div className="flex items-center justify-between gap-4">
                   <div className="flex items-center gap-2">
                     <Award className="w-4 h-4 text-purple-600" />
-                    <span className="font-bold text-slate-900 text-[11px]">
+                    <span className="font-bold text-slate-900 text-xs">
                       Assinatura eletrônica
                     </span>
                   </div>
-                  <span className="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 text-[10px] font-bold">
+                  <span className="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 text-[11px] font-bold">
                     Íntegro
                   </span>
                 </div>
-                <p className="text-[10px] text-slate-500 leading-snug">
+                <p className="text-xs text-slate-500 leading-snug">
                   {activeDoc.previewContent.signature}
                 </p>
-                <div className="flex items-center justify-between pt-1 border-t border-slate-200 text-[10px] text-slate-400">
+                <div className="flex items-center justify-between pt-1 border-t border-slate-200 text-xs text-slate-400">
                   <span className="font-mono">Data e hora do servidor</span>
                   <span className="text-teal-700 font-semibold flex items-center gap-1">
                     <QrCode className="w-3.5 h-3.5" />
@@ -210,7 +210,7 @@ export const DocumentSection: React.FC = () => {
               <ShieldCheck className="w-5 h-5 text-emerald-600 shrink-0" />
               <div>
                 <p className="font-bold">Documento Autêntico e Válido</p>
-                <p className="text-[11px] text-emerald-700">
+                <p className="text-xs text-emerald-700">
                   Assinado digitalmente por Dra. Vanessa Andrade (CRP 06/142980).
                 </p>
               </div>
@@ -218,7 +218,7 @@ export const DocumentSection: React.FC = () => {
 
             <div className="text-xs text-slate-600 space-y-1.5 bg-slate-50 p-3 rounded-xl border border-slate-200">
               <p><strong>Tipo:</strong> Atestado Psicológico</p>
-              <p><strong>Código de verificação:</strong> <code className="font-mono text-[10px]">e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855</code></p>
+              <p><strong>Código de verificação:</strong> <code className="font-mono text-xs">e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855</code></p>
               <p><strong>Sigilo Garantido:</strong> O prontuário clínico e as transcrições das sessões permanecem trancados e inacessíveis a terceiros.</p>
             </div>
 

@@ -30,7 +30,7 @@ export const AudiencePaths: React.FC<AudiencePathsProps> = ({ onOpenDemo, onExpl
           {trialHref ? (
             <a
               href={trialHref}
-              className="mt-4 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-semibold text-sm shadow-lg shadow-teal-600/25 transition-colors group"
+              className="mt-4 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-teal-700 hover:bg-teal-800 text-white font-semibold text-sm shadow-lg shadow-teal-600/25 transition-colors group"
             >
               Testar grátis por 14 dias
               <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
@@ -38,7 +38,7 @@ export const AudiencePaths: React.FC<AudiencePathsProps> = ({ onOpenDemo, onExpl
           ) : (
             <button
               onClick={onOpenDemo}
-              className="mt-4 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-semibold text-sm shadow-lg shadow-teal-600/25 transition-colors cursor-pointer group"
+              className="mt-4 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-teal-700 hover:bg-teal-800 text-white font-semibold text-sm shadow-lg shadow-teal-600/25 transition-colors cursor-pointer group"
             >
               Solicitar acesso gratuito
               <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
