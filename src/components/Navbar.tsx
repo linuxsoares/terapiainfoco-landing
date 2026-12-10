@@ -28,9 +28,9 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenDemo }) => {
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between">
+        <div className="flex items-center justify-between gap-6">
           {/* Logo */}
-          <a href="#" className="flex items-center gap-3 group">
+          <a href="#" className="flex items-center gap-3 group shrink-0">
             <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-teal-600 via-teal-500 to-emerald-400 flex items-center justify-center text-white shadow-md shadow-teal-500/20 group-hover:scale-105 transition-transform duration-200">
               <ShieldCheck className="w-6 h-6 text-white" />
             </div>
@@ -40,14 +40,14 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenDemo }) => {
                   Terapia<span className="text-teal-700">InFoco</span>
                 </span>
               </div>
-              <p className="text-xs text-slate-500 hidden sm:block">
+              <p className="text-xs text-slate-500 hidden sm:block lg:hidden whitespace-nowrap">
                 Teleconsulta • Prontuário • Evolução com IA
               </p>
             </div>
           </a>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+          <nav className="hidden lg:flex items-center gap-4 xl:gap-6 text-sm font-medium text-slate-600 whitespace-nowrap">
             <a
               href="#modulos"
 
@@ -66,26 +66,14 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenDemo }) => {
               className="hover:text-teal-600 transition-colors flex items-center gap-1.5 text-slate-800 font-semibold"
             >
               <Sparkles className="w-4 h-4 text-teal-500" />
-              Simulador de Evolução
+              Simulador de IA
             </a>
             <a
               href="#seguranca"
-              className="hover:text-teal-600 transition-colors flex items-center gap-1"
+              className="hover:text-teal-600 transition-colors hidden xl:flex items-center gap-1"
             >
               <Lock className="w-3.5 h-3.5 text-slate-400" />
-              Criptografia & LGPD
-            </a>
-            <a
-              href="#documentos-cfp"
-              className="hover:text-teal-600 transition-colors"
-            >
-              Laudos CFP
-            </a>
-            <a
-              href="#validar"
-              className="hover:text-teal-600 transition-colors"
-            >
-              Validar Documento
+              Segurança & LGPD
             </a>
             <a
               href="#precos"
@@ -95,7 +83,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenDemo }) => {
             </a>
             <a
               href="#faq"
-              className="hover:text-teal-600 transition-colors"
+              className="hidden xl:inline hover:text-teal-600 transition-colors"
             >
               FAQ
             </a>
@@ -103,11 +91,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenDemo }) => {
 
 
           {/* Action CTAs */}
-          <div className="hidden sm:flex items-center gap-3">
-            <div className="hidden xl:flex items-center gap-2 px-3 py-1 bg-emerald-50 text-emerald-700 rounded-full text-xs font-medium border border-emerald-200/60">
-              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-              Conforme CFP Res. 011/2018
-            </div>
+          <div className="hidden sm:flex items-center gap-2 xl:gap-3 shrink-0">
 
             <ThemeToggle />
 
@@ -122,7 +106,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenDemo }) => {
 
             <button
               onClick={onOpenDemo}
-              className="relative inline-flex items-center justify-center px-4 py-2.5 text-sm font-semibold text-white bg-slate-900 rounded-lg shadow-sm hover:bg-teal-700 transition-all duration-200 active:scale-95 group"
+              className="relative inline-flex whitespace-nowrap items-center justify-center px-4 py-2.5 text-sm font-semibold text-white bg-slate-900 rounded-lg shadow-sm hover:bg-teal-700 transition-all duration-200 active:scale-95 group"
             >
               <span>Solicitar Acesso Beta</span>
               <ArrowRight className="w-4 h-4 ml-1.5 transition-transform group-hover:translate-x-1" />
@@ -135,7 +119,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenDemo }) => {
           {/* Mobile Menu Toggle */}
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="md:hidden p-2 rounded-lg text-slate-600 hover:text-slate-900 hover:bg-slate-100"
+            className="lg:hidden p-2 rounded-lg text-slate-600 hover:text-slate-900 hover:bg-slate-100"
             aria-label="Abrir menu"
           >
             {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -144,7 +128,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenDemo }) => {
 
         {/* Mobile Menu Dropdown */}
         {mobileMenuOpen && (
-          <div className="md:hidden mt-3 pt-3 pb-4 border-t border-slate-200 bg-white/95 backdrop-blur-md rounded-2xl shadow-xl px-4 space-y-3">
+          <div className="lg:hidden mt-3 pt-3 pb-4 border-t border-slate-200 bg-white/95 backdrop-blur-md rounded-2xl shadow-xl px-4 space-y-3">
             <a
               href="#modulos"
               onClick={() => setMobileMenuOpen(false)}
