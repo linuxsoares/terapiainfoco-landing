@@ -136,14 +136,14 @@ export const Footer: React.FC<FooterProps> = ({ onOpenDemo }) => {
           </p>
           <button
             onClick={onOpenDemo}
-            className="shrink-0 px-4 py-2 rounded-lg bg-teal-600 hover:bg-teal-500 text-white font-bold text-xs transition-colors cursor-pointer"
+            className="shrink-0 px-4 py-2 rounded-lg bg-teal-700 hover:bg-teal-800 text-white font-bold text-xs transition-colors cursor-pointer"
           >
             Acesso Beta
           </button>
         </div>
 
         {/* Bottom Line */}
-        <div className="pt-8 border-t border-slate-900 flex flex-col sm:flex-row items-center justify-between gap-4 text-slate-500 text-[11px]">
+        <div className="pt-8 border-t border-slate-900 flex flex-col sm:flex-row items-center justify-between gap-4 text-slate-500 text-xs">
           <p>© {new Date().getFullYear()} TerapiaInFoco Tecnologia em Saúde Mental Ltda. Todos os direitos reservados.</p>
           <div className="flex items-center gap-4">
             <a href="#termos" className="hover:text-slate-400">Termos de Uso</a>

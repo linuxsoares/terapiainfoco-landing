@@ -105,7 +105,7 @@ export const FaqSection: React.FC<FaqSectionProps> = ({ onOpenDemo }) => {
           </p>
           <button
             onClick={onOpenDemo}
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-semibold text-xs transition-colors cursor-pointer"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-teal-700 hover:bg-teal-800 text-white font-semibold text-xs transition-colors cursor-pointer"
           >
             <MessageSquare className="w-3.5 h-3.5" />
             <span>Falar com um Especialista em Saúde Digital</span>

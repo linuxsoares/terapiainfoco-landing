@@ -146,13 +146,13 @@ export const ValidationPortal: React.FC = () => {
                   <div className="p-3.5 rounded-xl bg-white border border-slate-200 space-y-1">
                     <span className="text-slate-500 font-medium">Profissional Emissor(a):</span>
                     <p className="font-bold text-slate-900">{result.document.therapistName}</p>
-                    <p className="text-[11px] text-teal-700 font-medium">CRP {result.document.therapistCrp}</p>
+                    <p className="text-xs text-teal-700 font-medium">CRP {result.document.therapistCrp}</p>
                   </div>
 
                   <div className="p-3.5 rounded-xl bg-white border border-slate-200 space-y-1">
                     <span className="text-slate-500 font-medium">Paciente (Iniciais LGPD):</span>
                     <p className="font-bold text-slate-900 font-mono text-sm">{result.document.patientInitials}</p>
-                    <p className="text-[10px] text-slate-400">Preservação de identidade (Art. 11 LGPD)</p>
+                    <p className="text-xs text-slate-400">Preservação de identidade (Art. 11 LGPD)</p>
                   </div>
 
                   <div className="p-3.5 rounded-xl bg-white border border-slate-200 space-y-1">
@@ -170,11 +170,11 @@ export const ValidationPortal: React.FC = () => {
 
                 {/* Hash Criptográfico PAdES / SHA-256 */}
                 <div className="p-3.5 rounded-xl bg-slate-900 text-white text-xs space-y-1">
-                  <span className="text-[10px] uppercase font-bold tracking-wider text-slate-400 flex items-center gap-1.5">
+                  <span className="text-[11px] uppercase font-bold tracking-wider text-slate-400 flex items-center gap-1.5">
                     <Lock className="w-3.5 h-3.5 text-teal-400" />
                     Código de verificação da assinatura digital
                   </span>
-                  <p className="font-mono text-[11px] text-emerald-400 break-all">
+                  <p className="font-mono text-xs text-emerald-400 break-all">
                     {result.document.signaturePadesHash}
                   </p>
                 </div>

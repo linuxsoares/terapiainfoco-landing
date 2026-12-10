@@ -62,7 +62,7 @@ export const RoiCalculator: React.FC<RoiCalculatorProps> = ({ onOpenDemo }) => {
                   onChange={(e) => setSessionsPerWeek(Number(e.target.value))}
                   className="w-full accent-teal-600 cursor-pointer"
                 />
-                <div className="flex justify-between text-[11px] text-slate-400">
+                <div className="flex justify-between text-xs text-slate-400">
                   <span>5 sessões</span>
                   <span>50 sessões/sem</span>
                 </div>
@@ -86,7 +86,7 @@ export const RoiCalculator: React.FC<RoiCalculatorProps> = ({ onOpenDemo }) => {
                   onChange={(e) => setCurrentMinutesPerNote(Number(e.target.value))}
                   className="w-full accent-teal-600 cursor-pointer"
                 />
-                <div className="flex justify-between text-[11px] text-slate-400">
+                <div className="flex justify-between text-xs text-slate-400">
                   <span>10 min (rápido)</span>
                   <span>40 min (detalhado)</span>
                 </div>
@@ -110,7 +110,7 @@ export const RoiCalculator: React.FC<RoiCalculatorProps> = ({ onOpenDemo }) => {
                   onChange={(e) => setSessionPrice(Number(e.target.value))}
                   className="w-full accent-teal-600 cursor-pointer"
                 />
-                <div className="flex justify-between text-[11px] text-slate-400">
+                <div className="flex justify-between text-xs text-slate-400">
                   <span>R$ 80</span>
                   <span>R$ 400</span>
                 </div>
@@ -125,7 +125,7 @@ export const RoiCalculator: React.FC<RoiCalculatorProps> = ({ onOpenDemo }) => {
                   <Sparkles className="w-4 h-4 text-teal-400" />
                   Seu Ganho Mensal Estimado
                 </span>
-                <span className="text-[10px] text-slate-400 font-mono">
+                <span className="text-xs text-slate-400 font-mono">
                   ~{sessionsPerMonth} sessões/mês
                 </span>
               </div>
@@ -154,7 +154,7 @@ export const RoiCalculator: React.FC<RoiCalculatorProps> = ({ onOpenDemo }) => {
                   <p className="text-2xl font-bold text-emerald-400">
                     R$ {extraRevenuePotential.toLocaleString('pt-BR')} <span className="text-xs text-slate-400 font-normal">/ mês</span>
                   </p>
-                  <p className="text-[11px] text-slate-400">
+                  <p className="text-xs text-slate-400">
                     Estimativa: considera cerca de 3 minutos para revisar o rascunho de cada sessão e que 60% do tempo poupado vire novas consultas. O resultado real depende da sua rotina.
                   </p>
                 </div>

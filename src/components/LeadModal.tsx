@@ -154,10 +154,10 @@ export const LeadModal: React.FC<LeadModalProps> = ({ isOpen, onClose }) => {
                   id="lead-consent"
                   checked={formData.consent}
                   onChange={(e) => setFormData({ ...formData, consent: e.target.checked })}
-                  className="mt-0.5 rounded text-teal-600 focus:ring-teal-500 cursor-pointer"
+                  className="mt-0.5 rounded text-teal-700 focus:ring-teal-500 cursor-pointer"
                   required
                 />
-                <label htmlFor="lead-consent" className="text-[11px] text-slate-600 leading-tight">
+                <label htmlFor="lead-consent" className="text-xs text-slate-600 leading-tight">
                   Autorizo o contato para agendamento da sessão de onboarding e concordo com o tratamento de dados segundo a LGPD.
                 </label>
               </div>
@@ -180,14 +180,14 @@ export const LeadModal: React.FC<LeadModalProps> = ({ isOpen, onClose }) => {
               <button
                 type="submit"
                 disabled={submitting}
-                className="w-full py-3.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-bold text-sm flex items-center justify-center gap-2 shadow-lg shadow-teal-600/25 transition-all cursor-pointer disabled:opacity-50"
+                className="w-full py-3.5 rounded-xl bg-teal-700 hover:bg-teal-800 text-white font-bold text-sm flex items-center justify-center gap-2 shadow-lg shadow-teal-600/25 transition-all cursor-pointer disabled:opacity-50"
               >
                 <span>{submitting ? 'Enviando...' : 'Garantir Meu Acesso VIP Gratuito'}</span>
                 <ArrowRight className="w-4 h-4" />
               </button>
             </form>
 
-            <div className="pt-2 flex items-center justify-center gap-2 text-[11px] text-slate-400">
+            <div className="pt-2 flex items-center justify-center gap-2 text-xs text-slate-400">
               <Lock className="w-3.5 h-3.5 text-teal-600" />
               <span>Seus dados nunca serão compartilhados com terceiros.</span>
             </div>

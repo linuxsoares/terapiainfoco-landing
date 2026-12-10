@@ -90,7 +90,7 @@ export const NewsletterSection: React.FC = () => {
                 id="newsletter-consent"
                 checked={form.consent}
                 onChange={(e) => setForm({ ...form, consent: e.target.checked })}
-                className="mt-0.5 rounded text-teal-600 focus:ring-teal-500 cursor-pointer"
+                className="mt-0.5 rounded text-teal-700 focus:ring-teal-500 cursor-pointer"
               />
               <label htmlFor="newsletter-consent" className="text-xs text-slate-600 leading-snug">
                 {NEWSLETTER_CONSENT_TEXT}
@@ -114,12 +114,12 @@ export const NewsletterSection: React.FC = () => {
             <button
               type="submit"
               disabled={sending}
-              className="w-full sm:w-auto px-6 py-3 rounded-xl bg-teal-600 hover:bg-teal-500 text-white text-sm font-bold transition-colors cursor-pointer disabled:opacity-60"
+              className="w-full sm:w-auto px-6 py-3 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-sm font-bold transition-colors cursor-pointer disabled:opacity-60"
             >
               {sending ? 'Enviando...' : 'Quero receber'}
             </button>
 
-            <p className="text-[11px] text-slate-500 leading-snug">
+            <p className="text-xs text-slate-500 leading-snug">
               Usamos seu e-mail (e o nome, se informar) só para enviar a newsletter. Você recebe um link para confirmar a
               inscrição; sem a confirmação, o endereço é apagado em 7 dias. Para sair, use o link no fim de qualquer e-mail
               ou escreva para {PRIVACY_CONTACT_EMAIL}.

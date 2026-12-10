@@ -61,7 +61,7 @@ export const ComparisonTable: React.FC = () => {
                   {/* TerapiaInFoco column */}
                   <td className="py-4 px-6 bg-teal-50/50 text-center border-x border-teal-200/50">
                     <div className="flex items-center justify-center">
-                      <span className="w-7 h-7 rounded-full bg-teal-600 text-white flex items-center justify-center shadow-xs">
+                      <span className="w-7 h-7 rounded-full bg-teal-700 text-white flex items-center justify-center shadow-xs">
                         <Check className="w-4 h-4" />
                       </span>
                     </div>

@@ -37,10 +37,10 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenDemo }) => {
             <div>
               <div className="flex items-center gap-2">
                 <span className="text-xl font-bold tracking-tight text-slate-900 font-sans">
-                  Terapia<span className="text-teal-600">InFoco</span>
+                  Terapia<span className="text-teal-700">InFoco</span>
                 </span>
               </div>
-              <p className="text-[11px] text-slate-500 hidden sm:block">
+              <p className="text-xs text-slate-500 hidden sm:block">
                 Teleconsulta • Prontuário • Evolução com IA
               </p>
             </div>
@@ -224,7 +224,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenDemo }) => {
                   setMobileMenuOpen(false);
                   onOpenDemo();
                 }}
-                className="w-full flex items-center justify-center gap-2 py-3 bg-teal-600 text-white rounded-xl font-semibold text-sm shadow-md"
+                className="w-full flex items-center justify-center gap-2 py-3 bg-teal-700 text-white rounded-xl font-semibold text-sm shadow-md"
               >
                 <span>Solicitar Acesso Beta</span>
                 <ArrowRight className="w-4 h-4" />

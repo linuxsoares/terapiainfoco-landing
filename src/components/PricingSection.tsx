@@ -86,14 +86,14 @@ export const PricingSection: React.FC<PricingProps> = ({ onOpenDemo }) => {
                     onClick={onOpenDemo}
                     className={`w-full py-3.5 px-4 rounded-xl font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition-all cursor-pointer ${
                       plan.popular
-                        ? 'bg-teal-600 hover:bg-teal-700 text-white shadow-lg shadow-teal-600/25'
+                        ? 'bg-teal-700 hover:bg-teal-800 text-white shadow-lg shadow-teal-600/25'
                         : 'bg-slate-900 hover:bg-slate-800 text-white'
                     }`}
                   >
                     <span>{plan.cta}</span>
                     <ArrowRight className="w-4 h-4" />
                   </button>
-                  <p className="text-[10px] text-slate-400 text-center mt-2.5">
+                  <p className="text-xs text-slate-400 text-center mt-2.5">
                     Cancela quando quiser • Sem fidelidade oculta
                   </p>
                 </div>
