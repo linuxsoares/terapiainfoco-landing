@@ -60,9 +60,9 @@ Detalhes: https://terapiainfoco.com.br/#precos
 ## Links
 
 - [Página inicial](https://terapiainfoco.com.br/): visão geral do produto
-- [Criar conta de psicólogo (teste grátis)](https://app.terapiainfoco.com.br/?cadastro=psicologo)
-- [Buscar psicólogo](https://app.terapiainfoco.com.br/?vitrine=psicologos)
-- [Criar conta de paciente](https://app.terapiainfoco.com.br/?cadastro=paciente)
+- [Criar conta de psicólogo (teste grátis)](https://app.terapiainfoco.com.br/?cadastro=psicologo&utm_medium=llms-txt)
+- [Buscar psicólogo](https://app.terapiainfoco.com.br/?vitrine=psicologos&utm_medium=llms-txt)
+- [Criar conta de paciente](https://app.terapiainfoco.com.br/?cadastro=paciente&utm_medium=llms-txt)
 - [Validar documento psicológico](https://terapiainfoco.com.br/#validar)
 - [Perguntas frequentes](https://terapiainfoco.com.br/#faq)
 - [Segurança e LGPD](https://terapiainfoco.com.br/#seguranca)
