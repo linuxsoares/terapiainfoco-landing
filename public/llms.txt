@@ -1,0 +1,73 @@
+# TerapiaInFoco
+
+> Plataforma brasileira de telepsicologia para psicólogos clínicos e clínicas: sala de teleconsulta própria e sem gravação, transcrição da sessão que separa psicólogo e paciente, rascunho da evolução clínica (SOAP) gerado por IA e sempre revisado pelo psicólogo, e prontuário eletrônico cifrado, dentro das normas do CFP e da LGPD. Pacientes encontram psicólogos com CRP verificado e agendam sessões on-line.
+
+Site: https://terapiainfoco.com.br
+Painel (psicólogos e pacientes): https://app.terapiainfoco.com.br
+Idioma: português do Brasil. Atende psicólogos com registro ativo no CRP e pacientes no Brasil.
+
+## Para psicólogos e clínicas
+
+- Teleconsulta em sala própria, com vídeo criptografado, criada para cada consulta, com sala de espera: o paciente do horário seguinte fica retido até o psicólogo liberar a entrada. Nenhuma gravação de áudio ou vídeo é feita; o áudio vira texto durante a sessão e é descartado.
+- Transcrição por participante (psicólogo e paciente) e rascunho da evolução clínica no formato SOAP gerado por IA logo após a sessão. Nenhuma nota é registrada sem revisão e assinatura do psicólogo.
+- Antes da sessão: plano registrado na sessão anterior, metas, escalas (ex.: GAD-7), check-in do paciente e, opcionalmente, até 5 pontos para retomar sugeridos pela IA com a origem de cada um. A condução da sessão é sempre do psicólogo.
+- Prontuário eletrônico imutável (append-only), conforme a Resolução CFP nº 001/2009: registros selados não podem ser apagados nem sobrescritos; retificações ficam averbadas ao original. Guarda por 20 anos (Lei nº 13.787/2018).
+- Documentos psicológicos (atestados, declarações, laudos) conforme a Resolução CFP nº 006/2019, em PDF/A, com assinatura eletrônica da plataforma e QR Code de validação pública que não expõe o prontuário. O PDF pode ser assinado também com certificado ICP-Brasil ou pelo assinador do gov.br.
+- Agenda, cadastro de pacientes, portal do paciente e lembretes automáticos por e-mail 48 h antes, com confirmação ou cancelamento pelo link.
+- Página pública na busca de psicólogos da plataforma.
+- Migração assistida gratuita de prontuários.
+
+## Para pacientes
+
+- Busca de psicólogos por abordagem, especialidade e valor da sessão. Só aparecem perfis com CRP verificado pela equipe.
+- Agendamento on-line com conta de paciente e aceite do termo de consentimento.
+- Na véspera, o paciente pode contar ao psicólogo o que quer trazer para a sessão.
+- A sessão acontece na sala de teleconsulta da plataforma, sem gravação.
+- Quem recebeu um atestado, declaração ou laudo pode conferir a autenticidade pelo QR Code ou pelo código do documento em https://terapiainfoco.com.br/#validar
+
+## Segurança e privacidade
+
+- Prontuários, nomes e CPFs são criptografados campo a campo (envelope encryption, AES-256-GCM) antes de chegar ao banco; a chave mestra fica fora do banco de dados.
+- Busca por CPF via índice cego: o CPF não fica legível no banco.
+- Acesso com senha e verificação em duas etapas.
+- IA: o rascunho é gerado via API da OpenAI, que não usa esses dados para treinar modelos. Nomes, CPF, telefones e e-mails são removidos do texto antes do envio. A IA só é usada com consentimento específico do paciente, registrado na plataforma.
+- Pedido de exclusão (LGPD Art. 18): os dados de contato são anonimizados e o prontuário fica cifrado e bloqueado até o fim do prazo legal de guarda.
+- O TerapiaInFoco atua como operador de dados (LGPD Art. 11); o psicólogo é o responsável técnico e ético pelos registros e documentos.
+
+## Normas atendidas
+
+- Resolução CFP nº 011/2018 (atendimento psicológico on-line / e-Psi)
+- Resolução CFP nº 006/2019 (documentos escritos)
+- Resolução CFP nº 001/2009 (prontuário)
+- Lei nº 13.787/2018 (prontuário eletrônico, guarda por 20 anos)
+- Código de Ética Profissional do Psicólogo, Art. 9º (sigilo)
+- LGPD (Lei nº 13.709/2018)
+
+## Planos (valores mensais em reais)
+
+Todos os planos têm os mesmos recursos; muda apenas quantas sessões por mês usam transcrição e rascunho com IA. Sessões sem IA são ilimitadas.
+
+- Inicial: R$ 39,90, 15 sessões com IA por mês
+- Essencial: R$ 69,90, 35 sessões com IA por mês
+- Profissional: R$ 99,90, 60 sessões com IA por mês
+- Agenda Cheia: R$ 159,90, 100 sessões com IA por mês
+- Sessão avulsa com IA além da cota: R$ 2,50
+- Teste grátis de 14 dias com até 5 sessões com IA, sem cartão de crédito. Sem fidelidade.
+- Clínicas: cada psicólogo escolhe o próprio plano.
+
+Detalhes: https://terapiainfoco.com.br/#precos
+
+## Links
+
+- [Página inicial](https://terapiainfoco.com.br/): visão geral do produto
+- [Criar conta de psicólogo (teste grátis)](https://app.terapiainfoco.com.br/?cadastro=psicologo)
+- [Buscar psicólogo](https://app.terapiainfoco.com.br/?vitrine=psicologos)
+- [Criar conta de paciente](https://app.terapiainfoco.com.br/?cadastro=paciente)
+- [Validar documento psicológico](https://terapiainfoco.com.br/#validar)
+- [Perguntas frequentes](https://terapiainfoco.com.br/#faq)
+- [Segurança e LGPD](https://terapiainfoco.com.br/#seguranca)
+
+## Optional
+
+- [Termos de Uso](https://terapiainfoco.com.br/#termos)
+- [Aviso de Privacidade](https://terapiainfoco.com.br/#privacidade)

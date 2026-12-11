@@ -1,0 +1,6 @@
+# TerapiaInFoco: landing pública. Buscadores e assistentes de IA são bem-vindos.
+# Resumo do produto para modelos de linguagem: https://terapiainfoco.com.br/llms.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://terapiainfoco.com.br/sitemap.xml
