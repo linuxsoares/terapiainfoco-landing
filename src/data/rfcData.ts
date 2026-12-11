@@ -364,6 +364,11 @@ export const FAQS = [
     answer: 'A sessão acontece em uma sala própria, com vídeo criptografado de ponta a ponta, criada para cada consulta: só entram o psicólogo e o paciente daquela sessão, com sala de espera, e nenhuma gravação de áudio ou vídeo é feita. A fala é transcrita durante a sessão e o áudio é descartado logo em seguida, então os dados de saúde não passam por ferramentas de videoconferência de terceiros.'
   },
   {
+    category: 'Teleconsulta & Prática',
+    question: 'Já uso planilha ou outro sistema. Preciso cadastrar meus pacientes um a um?',
+    answer: 'Não. Em Pacientes, o botão "Importar CSV" traz até 200 pacientes por vez de uma planilha salva como CSV (Excel, Google Planilhas ou exportação do sistema anterior), com nome, e-mail, telefone, data de nascimento e CPF. Antes de importar você vê uma prévia com os erros de cada linha, quem já está cadastrado é pulado, e cada paciente recebe por e-mail o convite para criar a conta. Os dados são cifrados ao entrar. O consentimento para transcrição com IA continua sendo pedido a cada paciente. Para trazer prontuários antigos, a migração assistida é gratuita.'
+  },
+  {
     category: 'Prontuário & Documentos',
     question: 'Os documentos emitidos (atestados, declarações e laudos) são aceitos legalmente?',
     answer: 'Sim. Todos os documentos seguem rigorosamente a estrutura prevista na Resolução CFP nº 006/2019 e saem com assinatura eletrônica da plataforma; quem precisar de assinatura com certificado digital pode baixar o PDF e assiná-lo com o próprio certificado ICP-Brasil ou no assinador do gov.br. Cada documento gerado acompanha um QR Code criptográfico que permite a empresas, escolas ou juízos validarem a autenticidade e integridade do atestado sem expor os dados sigilosos do prontuário.'
@@ -373,6 +378,7 @@ export const FAQS = [
 /** Recursos incluídos em todos os planos; os planos mudam só a cota de sessões com IA. */
 export const PRICING_INCLUDED = [
   'Agenda, pacientes e prontuário ilimitados',
+  'Importação de pacientes por planilha (CSV), com convite automático',
   'Sala de teleconsulta própria com sala de espera',
   'Prontuário eletrônico imutável (CFP nº 001/2009)',
   'Atestados, laudos e declarações (CFP nº 006/2019) com validação por QR Code',

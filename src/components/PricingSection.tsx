@@ -135,11 +135,11 @@ export const PricingSection: React.FC<PricingProps> = ({ onOpenDemo }) => {
         <div className="mt-14 max-w-2xl mx-auto p-4 rounded-2xl bg-white border border-slate-200 text-center text-xs text-slate-600 flex flex-col sm:flex-row items-center justify-center gap-4">
           <div className="flex items-center gap-1.5 font-semibold text-slate-800">
             <ShieldCheck className="w-4 h-4 text-emerald-600" />
-            <span>Migração Assistida Gratuita de Prontuários</span>
+            <span>Traga seus pacientes em minutos</span>
           </div>
           <span className="hidden sm:inline text-slate-300">|</span>
           <div className="text-slate-500">
-            Importamos sua base de pacientes com encriptação instantânea.
+            Importe a lista por planilha (CSV) do Excel, Google Planilhas ou do sistema anterior. Cada paciente recebe o convite por e-mail. Prontuários antigos: migração assistida gratuita.
           </div>
         </div>
 
