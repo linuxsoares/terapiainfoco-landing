@@ -15,6 +15,7 @@ Idioma: português do Brasil. Atende psicólogos com registro ativo no CRP e pac
 - Documentos psicológicos (atestados, declarações, laudos) conforme a Resolução CFP nº 006/2019, em PDF/A, com assinatura eletrônica da plataforma e QR Code de validação pública que não expõe o prontuário. O PDF pode ser assinado também com certificado ICP-Brasil ou pelo assinador do gov.br.
 - Agenda, cadastro de pacientes, portal do paciente e lembretes automáticos por e-mail 48 h antes, com confirmação ou cancelamento pelo link.
 - Página pública na busca de psicólogos da plataforma.
+- Importação de pacientes por planilha (CSV, até 200 por vez) do Excel, Google Planilhas ou do sistema anterior, com prévia dos erros e convite automático por e-mail.
 - Migração assistida gratuita de prontuários.
 
 ## Para pacientes
