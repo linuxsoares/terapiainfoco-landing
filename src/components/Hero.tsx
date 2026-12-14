@@ -47,10 +47,13 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDemo, onExploreSimulator }) =>
 
             {/* Subtitle */}
             <p className="text-lg sm:text-xl text-slate-600 font-normal leading-relaxed max-w-2xl mx-auto lg:mx-0">
-              Atenda online com sigilo, receba o{' '}
-              <strong className="text-teal-700 font-semibold">rascunho da evolução clínica</strong> logo após a sessão e mantenha seu consultório{' '}
-              <strong className="text-slate-900 font-semibold">dentro das normas do CFP</strong>. Teleconsulta própria{' '}
-              <strong className="text-slate-900 font-semibold">sem gravação</strong>, prontuário cifrado e nenhuma nota registrada sem a sua revisão.
+              Seu consultório digital em um só lugar: teleconsulta própria{' '}
+              <strong className="text-slate-900 font-semibold">sem gravação</strong>, o{' '}
+              <strong className="text-teal-700 font-semibold">rascunho da evolução</strong> pronto para você revisar logo após a sessão e o prontuário cifrado{' '}
+              <strong className="text-slate-900 font-semibold">dentro das normas do CFP</strong>. Sem juntar videochamada, transcrição e prontuário de fornecedores diferentes.
+            </p>
+            <p className="text-sm text-slate-500 max-w-2xl mx-auto lg:mx-0">
+              De bônus, seu perfil na busca de psicólogos, <strong className="text-slate-700 font-semibold">sem comissão por sessão</strong>: o paciente paga direto a você.
             </p>
 
             {/* Um caminho para cada público */}
