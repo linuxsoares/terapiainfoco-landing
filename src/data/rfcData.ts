@@ -388,7 +388,7 @@ export const PRICING_INCLUDED = [
   'Prontuário eletrônico imutável (CFP nº 001/2009)',
   'Atestados, laudos e declarações (CFP nº 006/2019) com validação por QR Code',
   'Portal do paciente e lembretes automáticos por e-mail',
-  'Página pública na busca de psicólogos',
+  'Página pública na busca de psicólogos, sem comissão por sessão',
   'Prontuário e dados do paciente cifrados',
   'Sessões sem IA ilimitadas'
 ];
