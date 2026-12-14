@@ -345,6 +345,11 @@ export const FAQS = [
   },
   {
     category: 'Segurança & LGPD',
+    question: 'A transcrição grava a sessão? O que acontece com o áudio?',
+    answer: 'Nada é gravado: nem áudio, nem vídeo. Com a autorização do paciente, o navegador envia a fala em trechos de 8 segundos, por conexão cifrada, para ser convertida em texto, e o áudio é apagado da memória assim que o texto fica pronto. O vídeo nunca é enviado para transcrição. Só o texto, cifrado, vai para o prontuário, e o paciente pode recusar ou revogar a transcrição a qualquer momento: a sessão continua normalmente, só sem o texto.'
+  },
+  {
+    category: 'Segurança & LGPD',
     question: 'A inteligência artificial retém ou utiliza os dados dos meus pacientes para treinamento?',
     answer: 'Não. O rascunho da evolução é gerado com a OpenAI, que não usa os dados enviados pela API para treinar modelos. Antes do envio, nomes, CPF, telefones e e-mails são removidos do texto. A teleconsulta não é gravada: o áudio vira texto durante a sessão e é descartado, e a síntese só acontece com o consentimento específico do paciente para uso de IA, registrado na plataforma.'
   },

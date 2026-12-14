@@ -5,7 +5,8 @@ import {
   FileCheck2,
   Sparkles,
   CheckCircle2,
-  Lock
+  Lock,
+  MicOff
 } from 'lucide-react';
 import { AudiencePaths } from './AudiencePaths';
 
@@ -57,6 +58,10 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDemo, onExploreSimulator }) =>
 
             {/* Quick Proof Badges */}
             <div className="flex flex-wrap items-center justify-center lg:justify-start gap-y-2 gap-x-5 text-xs text-slate-600 font-medium">
+              <div className="flex items-center gap-1.5">
+                <MicOff className="w-4 h-4 text-teal-600" />
+                <span>Sessão nunca gravada: o áudio vira texto e é apagado</span>
+              </div>
               <div className="flex items-center gap-1.5">
                 <CheckCircle2 className="w-4 h-4 text-teal-600" />
                 <span>Você revisa tudo o que a IA escreve</span>
@@ -148,6 +153,14 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDemo, onExploreSimulator }) =>
                   </p>
                 </div>
               </div>
+
+              {/* O que acontece com o áudio: a dúvida mais comum sobre transcrição */}
+              <p className="flex items-start gap-1.5 text-[11px] text-slate-500 leading-snug">
+                <MicOff className="w-3.5 h-3.5 text-teal-600 shrink-0 mt-px" />
+                <span>
+                  Nada é gravado: a cada 8 segundos a fala vira texto e o áudio é apagado. Só o texto, cifrado, vai para o prontuário.
+                </span>
+              </p>
 
               {/* AI Auto-Generated SOAP Draft */}
               <div className="bg-teal-50/50 rounded-xl p-3.5 border border-teal-100/80 space-y-2">
