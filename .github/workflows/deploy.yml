@@ -41,6 +41,10 @@ jobs:
             echo "::warning::Variável LANDING_APP_URL não definida: os links para o painel (entrar, buscar psicólogo) ficarão ocultos."
           fi
 
+      # Guardas de código visual (Sparkles e roxo só em IA): falha aqui impede o deploy
+      - name: Testes
+        run: bun test
+
       - name: Compilar projeto (Vite build)
         run: bun run build
         env:

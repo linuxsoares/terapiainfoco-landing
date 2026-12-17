@@ -60,8 +60,8 @@ export const AudiencePaths: React.FC<AudiencePathsProps> = ({ onOpenDemo, onExpl
         </div>
 
         {/* Paciente */}
-        <div className="p-5 rounded-2xl bg-white border border-indigo-200 shadow-md shadow-indigo-600/5 flex flex-col">
-          <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-indigo-700">
+        <div className="p-5 rounded-2xl bg-white border border-slate-200 shadow-md shadow-slate-900/5 flex flex-col">
+          <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-teal-700">
             <HeartHandshake className="w-4 h-4" />
             Busco atendimento
           </div>
@@ -70,7 +70,7 @@ export const AudiencePaths: React.FC<AudiencePathsProps> = ({ onOpenDemo, onExpl
           </p>
           <a
             href="#agendamento-online"
-            className="mt-4 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-800 font-semibold text-sm border border-indigo-200 transition-colors"
+            className="mt-4 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-white hover:bg-teal-50 text-teal-800 font-semibold text-sm border border-teal-600/40 transition-colors"
           >
             <Search className="w-4 h-4" />
             Encontrar psicólogo

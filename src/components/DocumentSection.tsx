@@ -19,8 +19,8 @@ export const DocumentSection: React.FC = () => {
         
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-100 text-purple-900 text-xs font-semibold">
-            <Award className="w-3.5 h-3.5 text-purple-600" />
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-100 text-teal-900 text-xs font-semibold">
+            <Award className="w-3.5 h-3.5 text-teal-600" />
             <span>Resolução CFP nº 006/2019</span>
           </div>
 
@@ -41,7 +41,7 @@ export const DocumentSection: React.FC = () => {
               onClick={() => setSelectedDocId(doc.id)}
               className={`px-3.5 sm:px-5 py-2.5 sm:py-3 rounded-xl font-bold text-sm transition-all cursor-pointer ${
                 selectedDocId === doc.id
-                  ? 'bg-teal-700 text-white shadow-lg shadow-purple-600/25 ring-2 ring-purple-500'
+                  ? 'bg-teal-700 text-white shadow-lg shadow-teal-600/25 ring-2 ring-teal-500'
                   : 'bg-white text-slate-700 hover:bg-slate-100 border border-slate-200'
               }`}
             >
@@ -56,7 +56,7 @@ export const DocumentSection: React.FC = () => {
           {/* Left Column: Requirements & Regulation */}
           <div className="lg:col-span-5 space-y-6">
             <div className="bg-white rounded-2xl p-6 border border-slate-200/90 shadow-sm space-y-4">
-              <span className="text-xs font-mono font-bold text-purple-600 uppercase tracking-wider block">
+              <span className="text-xs font-mono font-bold text-teal-600 uppercase tracking-wider block">
                 {activeDoc.regulation}
               </span>
 
@@ -68,7 +68,7 @@ export const DocumentSection: React.FC = () => {
                 {activeDoc.purpose}
               </p>
 
-              <div className="p-3.5 rounded-xl bg-purple-50 border border-purple-100 text-xs text-purple-900 space-y-1">
+              <div className="p-3.5 rounded-xl bg-teal-50 border border-teal-100 text-xs text-teal-900 space-y-1">
                 <p className="font-bold">Estrutura Normatizada pelo CFP:</p>
                 <p className="font-mono text-slate-700">{activeDoc.structure}</p>
               </div>
@@ -98,7 +98,7 @@ export const DocumentSection: React.FC = () => {
                 onClick={() => setShowVerificationModal(true)}
                 className="w-full mt-2 py-3 px-4 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-xs flex items-center justify-center gap-2 cursor-pointer shadow-xs"
               >
-                <QrCode className="w-4 h-4 text-purple-400" />
+                <QrCode className="w-4 h-4 text-teal-400" />
                 <span>Simular Validação por Terceiro (Via QR Code)</span>
               </button>
             </div>
@@ -159,7 +159,7 @@ export const DocumentSection: React.FC = () => {
               <div className="inline-block bg-slate-50 border border-slate-200 rounded-xl p-3.5 text-left text-xs space-y-1.5 shadow-xs">
                 <div className="flex items-center justify-between gap-4">
                   <div className="flex items-center gap-2">
-                    <Award className="w-4 h-4 text-purple-600" />
+                    <Award className="w-4 h-4 text-teal-600" />
                     <span className="font-bold text-slate-900 text-xs">
                       Assinatura eletrônica
                     </span>
@@ -193,7 +193,7 @@ export const DocumentSection: React.FC = () => {
           <div className="bg-white rounded-2xl p-6 max-w-md w-full shadow-2xl space-y-4">
             <div className="flex items-center justify-between border-b border-slate-100 pb-3">
               <div className="flex items-center gap-2">
-                <QrCode className="w-5 h-5 text-purple-600" />
+                <QrCode className="w-5 h-5 text-teal-600" />
                 <h5 className="font-bold text-slate-900 text-sm">
                   Portal Público de Validação de Documento
                 </h5>

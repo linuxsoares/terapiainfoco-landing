@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { X, Sparkles, CheckCircle, ArrowRight, Lock } from 'lucide-react';
+import { X, Rocket, CheckCircle, ArrowRight, Lock } from 'lucide-react';
 import { landingApi } from '../services/api';
 
 interface LeadModalProps {
@@ -61,7 +61,7 @@ export const LeadModal: React.FC<LeadModalProps> = ({ isOpen, onClose }) => {
             {/* Modal Header */}
             <div className="space-y-2">
               <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-teal-50 border border-teal-200 text-teal-800 text-xs font-bold">
-                <Sparkles className="w-3.5 h-3.5 text-teal-600" />
+                <Rocket className="w-3.5 h-3.5 text-teal-600" />
                 <span>Acesso Antecipado Exclusivo • Cohort Piloto</span>
               </div>
               <h3 className="text-2xl font-extrabold text-slate-900 tracking-tight">

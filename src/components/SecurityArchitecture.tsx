@@ -185,7 +185,7 @@ export const SecurityArchitecture: React.FC = () => {
               </div>
 
               <p className="text-xs text-teal-400">
-                ✨ Os dados só ficam legíveis na sua tela, enquanto você está usando o sistema, e não são guardados abertos em lugar nenhum.
+                Os dados só ficam legíveis na sua tela, enquanto você está usando o sistema, e não são guardados abertos em lugar nenhum.
               </p>
             </div>
           )}
