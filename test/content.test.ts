@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'bun:test';
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { FAQS, PRICING_PLANS, RFC_MODULES } from '../src/data/rfcData';
+import { FAQS, PRICING_INCLUDED, PRICING_PLANS, RFC_MODULES } from '../src/data/rfcData';
 
 /** A landing só promete o que o produto faz (conferido no app em 17/12/2026) */
 const SRC = join(import.meta.dir, '../src');
@@ -32,5 +32,35 @@ describe('Recursos novos na landing', () => {
 
   it('anamnese assistida pela IA, revisada pelo psicólogo', () => {
     expect(module('modulo-4').highlights.join(' ')).toMatch(/[Aa]namnese.*IA.*revis/);
+  });
+});
+
+describe('Diário Guiado e Financeiro na landing', () => {
+  const src = readFileSync(join(SRC, 'components/FeatureModules.tsx'), 'utf8');
+
+  it('Financeiro: contas a receber, recibos para reembolso e Receita Saúde (o psicólogo emite no gov.br)', () => {
+    const m = RFC_MODULES.find((x) => x.id === 'modulo-financeiro');
+    expect(m).toBeDefined();
+    const all = `${m!.description} ${m!.highlights.join(' ')}`;
+    expect(all).toMatch(/[Cc]ontas a receber/);
+    expect(all).toMatch(/reembolso/);
+    expect(all).toMatch(/Receita Saúde/);
+    expect(all).toMatch(/gov\.br/);
+    expect(PRICING_INCLUDED.join(' ')).toMatch(/Financeiro/);
+    expect(FAQS.some((f) => /Receita Saúde|Imposto de Renda/i.test(f.question))).toBe(true);
+  });
+
+  it('Diário Guiado: opcional, com aceite do paciente, sem acompanhamento em tempo real, triagem de crise e resumo para o psicólogo', () => {
+    const m = RFC_MODULES.find((x) => x.id === 'modulo-diario');
+    expect(m).toBeDefined();
+    const all = `${m!.description} ${m!.highlights.join(' ')}`;
+    for (const fact of [/opcional/i, /consentimento|aceite/i, /tempo real/i, /188/, /resumo/i, /[Nn]ome, CPF/]) expect(all).toMatch(fact);
+    expect(FAQS.some((f) => /Diário Guiado/.test(f.question))).toBe(true);
+  });
+
+  it('cada módulo tem ícone e visual próprios', () => {
+    const icons = src.slice(src.indexOf('const moduleIcons'), src.indexOf('];', src.indexOf('const moduleIcons')));
+    expect((icons.match(/<\w+ /g) ?? []).length).toBe(RFC_MODULES.length);
+    for (let i = 0; i < RFC_MODULES.length; i++) expect(src).toContain(`selectedModule === ${i} &&`);
   });
 });

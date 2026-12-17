@@ -11,7 +11,11 @@ import {
   QrCode,
   Lock,
   Layers,
-  History
+  History,
+  Wallet,
+  BookHeart,
+  Receipt,
+  LifeBuoy
 } from 'lucide-react';
 import { RFC_MODULES } from '../data/rfcData';
 
@@ -24,7 +28,9 @@ export const FeatureModules: React.FC = () => {
     <Video className="w-5 h-5" />,
     <Sparkles className="w-5 h-5" />,
     <FileSpreadsheet className="w-5 h-5" />,
-    <FileText className="w-5 h-5" />
+    <FileText className="w-5 h-5" />,
+    <Wallet className="w-5 h-5" />,
+    <BookHeart className="w-5 h-5" />
   ];
 
   return (
@@ -356,6 +362,75 @@ export const FeatureModules: React.FC = () => {
                 </div>
               )}
 
+
+              {/* Module 7 Visual: Financeiro e Receita Saúde */}
+              {selectedModule === 6 && (
+                <div className="bg-white rounded-2xl p-6 border border-slate-200 shadow-md space-y-4">
+                  <div className="flex items-center justify-between border-b border-slate-100 pb-3">
+                    <div className="flex items-center gap-2">
+                      <Wallet className="w-4 h-4 text-teal-600" />
+                      <span className="text-sm font-bold text-slate-900">Contas a receber</span>
+                    </div>
+                    <span className="text-xs text-slate-500">Total em aberto: <strong className="text-slate-900">R$ 540,00</strong></span>
+                  </div>
+
+                  <div className="space-y-2.5 text-xs">
+                    <div className="p-3 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between gap-3">
+                      <div>
+                        <p className="font-bold text-slate-900">Carlos E.</p>
+                        <p className="text-slate-500">2 sessões em aberto · R$ 360,00</p>
+                      </div>
+                      <span className="px-2.5 py-1 rounded-lg bg-teal-700 text-white text-[11px] font-bold shrink-0">Quitar tudo</span>
+                    </div>
+                    <div className="p-3 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between gap-3">
+                      <div>
+                        <p className="font-bold text-slate-900">Mariana S.</p>
+                        <p className="text-slate-500">1 sessão em aberto · R$ 180,00</p>
+                      </div>
+                      <span className="px-2.5 py-1 rounded-lg border border-teal-600/40 text-teal-800 text-[11px] font-bold shrink-0">Recibo</span>
+                    </div>
+                  </div>
+
+                  <div className="p-3.5 rounded-xl bg-teal-50 border border-teal-100 text-xs text-teal-900 space-y-1.5">
+                    <p className="font-bold flex items-center gap-1.5"><Receipt className="w-4 h-4 text-teal-600" /> Receita Saúde · dezembro</p>
+                    <p>12 pagamentos prontos para lançar no gov.br, com CPF de quem pagou e de quem foi atendido.</p>
+                    <p className="text-teal-700 font-semibold">Copiar campo a campo · Baixar planilha · Marcar como lançado</p>
+                  </div>
+                </div>
+              )}
+
+              {/* Module 8 Visual: Diário Guiado do paciente (IA) */}
+              {selectedModule === 7 && (
+                <div className="bg-white rounded-2xl p-6 border border-slate-200 shadow-md space-y-4">
+                  <div className="flex items-center justify-between border-b border-slate-100 pb-3">
+                    <div className="flex items-center gap-2">
+                      <BookHeart className="w-4 h-4 text-teal-600" />
+                      <span className="text-sm font-bold text-slate-900">Diário Guiado · paciente</span>
+                    </div>
+                    <span className="text-xs text-slate-500">Quarta, 21:10</span>
+                  </div>
+
+                  <div className="p-2.5 rounded-lg bg-amber-50 border border-amber-200 text-[11px] text-amber-900">
+                    Este diário não tem acompanhamento em tempo real. Em crise, ligue 188 (CVV) ou 192 (SAMU).
+                  </div>
+
+                  <div className="space-y-2.5 text-xs">
+                    <div className="ml-8 p-3 rounded-xl bg-teal-700 text-white">
+                      Fiquei ansiosa de novo antes da reunião, mas lembrei de respirar devagar.
+                    </div>
+                    <div className="mr-8 p-3 rounded-xl bg-purple-50 border border-purple-200 text-slate-800">
+                      <p className="flex items-center gap-1.5 text-[11px] font-bold text-purple-800 mb-1"><Sparkles className="w-3.5 h-3.5" /> Diário Guiado</p>
+                      Que bom que você percebeu e usou a respiração. O que você notou no corpo depois de alguns minutos?
+                    </div>
+                  </div>
+
+                  <div className="p-3 rounded-xl bg-slate-900 text-white text-xs space-y-1">
+                    <p className="text-[11px] font-bold uppercase tracking-wider text-teal-300">Para o psicólogo · desde a última sessão</p>
+                    <p className="text-slate-200">Relata ansiedade antes de reuniões e uso da respiração diafragmática com alívio parcial.</p>
+                    <p className="text-slate-400 flex items-center gap-1"><LifeBuoy className="w-3.5 h-3.5" /> Sem sinais de crise no período</p>
+                  </div>
+                </div>
+              )}
             </div>
 
           </div>
