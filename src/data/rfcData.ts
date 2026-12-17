@@ -120,7 +120,7 @@ export const RFC_MODULES = [
     description: 'Controle completo da sua grade clínica com intervalo entre sessões, agendamento recorrente e lembretes por e-mail com confirmação de presença.',
     highlights: [
       'Lembrete automático por e-mail 48h antes, com confirmar ou cancelar pelo link',
-      'Políticas configuráveis de cancelamento prévio (ex: mínimo 24h)',
+      'Paciente cancela online até 24h antes; depois disso, só falando com você',
       'Intervalo entre sessões (10 a 15 min) para você respirar entre um atendimento e outro',
       'Fluxo de estados da sessão: Solicitada, Confirmada, Em Andamento e Concluída'
     ],
@@ -157,9 +157,10 @@ export const RFC_MODULES = [
     id: 'modulo-3',
     badge: 'Etapa 4 • Transcrever',
     title: 'Transcrição & Rascunho da Evolução com IA',
-    description: 'Capture as falas com consentimento verificado, separe com precisão quem é psicólogo e quem é paciente, e receba um rascunho da evolução clínica em segundos.',
+    description: 'Na teleconsulta, capture as falas com consentimento verificado e separe quem é psicólogo e quem é paciente. Na sessão presencial, dite o resumo logo depois. Nos dois casos, receba um rascunho da evolução clínica em segundos.',
     highlights: [
       'Separa automaticamente a fala do psicólogo e a do paciente',
+      'Atendeu presencialmente? Dite o resumo da sessão (até 10 min): o áudio vira texto e é apagado, você corrige e gera o rascunho',
       'Estruturação automática nos 4 eixos clínicos: Subjetivo, Objetivo, Avaliação e Plano',
       'Você sempre revisa, edita e assina: a IA não registra nada sozinha',
       'Nome, CPF e contatos saem do texto antes da IA, e os dados nunca são usados para treinar modelos'
@@ -174,7 +175,7 @@ export const RFC_MODULES = [
     highlights: [
       'Nada é apagado nem sobrescrito: correções entram como termos de retificação',
       'Segregação lógica entre notas de trabalho reflexivas e prontuário documental',
-      'Ficha de admissão e anamnese biopsicossocial completa',
+      'Anamnese biopsicossocial completa: a IA sugere os campos vazios a partir de uma sessão e você revisa antes de salvar',
       'Histórico de quem abriu ou alterou cada registro, protegido contra adulteração'
     ],
     tag: 'Conforme o CFP'
@@ -187,7 +188,7 @@ export const RFC_MODULES = [
     highlights: [
       'Modelos prontos: Declaração, Atestado, Relatório e Laudo Psicológico',
       'Assinatura eletrônica (certificado ICP-Brasil em breve)',
-      'Geração em PDF/A para preservação e integridade a longo prazo',
+      'PDF pronto para imprimir ou enviar, com o QR Code de validação no rodapé',
       'QR Code com verificação pública de integridade sem expor o prontuário sigiloso'
     ],
     tag: 'Resolução CFP 006/2019'
@@ -370,6 +371,11 @@ export const FAQS = [
   },
   {
     category: 'Teleconsulta & Prática',
+    question: 'Também atendo presencialmente. Consigo usar a IA nessas sessões?',
+    answer: 'Sim. Na sessão presencial não há um microfone por pessoa, então nada é captado durante o atendimento: logo depois, em Evoluções, você dita o resumo da sessão (até 10 minutos, com um roteiro do que comentar). O áudio vira texto em trechos de 8 segundos e é apagado, você corrige o texto e gera o rascunho da evolução nos 4 eixos, como na teleconsulta. Só a sua voz é usada, e o recurso exige o consentimento do paciente para uso de IA.'
+  },
+  {
+    category: 'Teleconsulta & Prática',
     question: 'Já uso planilha ou outro sistema. Preciso cadastrar meus pacientes um a um?',
     answer: 'Não. Em Pacientes, o botão "Importar CSV" traz até 200 pacientes por vez de uma planilha salva como CSV (Excel, Google Planilhas ou exportação do sistema anterior), com nome, e-mail, telefone, data de nascimento e CPF. Antes de importar você vê uma prévia com os erros de cada linha, quem já está cadastrado é pulado, e cada paciente recebe por e-mail o convite para criar a conta. Os dados são cifrados ao entrar. O consentimento para transcrição com IA continua sendo pedido a cada paciente. Para trazer prontuários antigos, a migração assistida é gratuita.'
   },
@@ -405,7 +411,7 @@ export const PRICING_PLANS = [
     aiSessions: 15,
     popular: false,
     features: [
-      'Transcrição ao vivo e rascunho da evolução revisado por você',
+      'Transcrição ao vivo ou ditado presencial, com rascunho da evolução revisado por você',
       'Até ~4 pacientes por semana com IA'
     ],
     cta: 'Começar teste grátis'
@@ -418,7 +424,7 @@ export const PRICING_PLANS = [
     aiSessions: 35,
     popular: false,
     features: [
-      'Transcrição ao vivo e rascunho da evolução revisado por você',
+      'Transcrição ao vivo ou ditado presencial, com rascunho da evolução revisado por você',
       'Sessão anterior à mão e pontos para retomar com IA',
       'Até ~8 pacientes por semana com IA'
     ],
@@ -433,7 +439,7 @@ export const PRICING_PLANS = [
     popular: true,
     badge: 'Mais escolhido',
     features: [
-      'Transcrição ao vivo e rascunho da evolução revisado por você',
+      'Transcrição ao vivo ou ditado presencial, com rascunho da evolução revisado por você',
       'Sessão anterior à mão, check-in do paciente e pontos para retomar com IA',
       'Até ~15 pacientes por semana com IA'
     ],
@@ -447,7 +453,7 @@ export const PRICING_PLANS = [
     aiSessions: 100,
     popular: false,
     features: [
-      'Transcrição ao vivo e rascunho da evolução revisado por você',
+      'Transcrição ao vivo ou ditado presencial, com rascunho da evolução revisado por você',
       'Sessão anterior à mão, check-in do paciente e pontos para retomar com IA',
       'Até ~25 pacientes por semana com IA'
     ],

@@ -77,7 +77,7 @@ export const DocumentSection: React.FC = () => {
                 <div className="flex items-start gap-2.5 text-xs text-slate-700">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
-                    <strong>Padrão PDF/A:</strong> Preservação documental a longo prazo sem distorções de fonte ou layout.
+                    <strong>PDF pronto para enviar:</strong> o documento sai em PDF, com o QR Code de validação no rodapé, para imprimir ou mandar a quem pediu.
                   </span>
                 </div>
                 <div className="flex items-start gap-2.5 text-xs text-slate-700">
