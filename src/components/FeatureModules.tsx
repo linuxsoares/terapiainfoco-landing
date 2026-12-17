@@ -48,7 +48,9 @@ export const FeatureModules: React.FC = () => {
         </div>
 
         {/* Module Navigation Tabs */}
-        <div className="mt-12 flex items-center justify-center gap-2 overflow-x-auto pb-4 scrollbar-none">
+        {/* Celular: rola para o lado (w-max mx-auto centraliza sem cortar o começo); tablet em diante: quebra em linhas */}
+        <div className="mt-12 overflow-x-auto pb-4 scrollbar-none">
+          <div className="flex items-center gap-2 w-max mx-auto p-1 md:w-auto md:flex-wrap md:justify-center">
           {RFC_MODULES.map((mod, idx) => (
             <button
               key={mod.id}
@@ -65,6 +67,7 @@ export const FeatureModules: React.FC = () => {
               <span>{mod.title.split('&')[0].trim()}</span>
             </button>
           ))}
+          </div>
         </div>
 
         {/* Selected Module Showcase Card */}
