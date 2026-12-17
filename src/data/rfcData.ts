@@ -218,6 +218,19 @@ export const RFC_MODULES = [
       'Nome, CPF, telefones e e-mails saem do texto antes da IA; você recebe no máximo um aviso por dia, sem o conteúdo'
     ],
     tag: 'Opcional para o paciente'
+  },
+  {
+    id: 'modulo-paciente',
+    badge: 'Depois da sessão',
+    title: 'Combinados da Sessão & Registro de Humor',
+    description: 'O paciente sai da sessão com os combinados por escrito e conta como está nos dias seguintes. Você chega à próxima sessão sabendo como foi a semana.',
+    highlights: [
+      'Combinados da sessão: a IA sugere até 6 pontos a partir só do Subjetivo e do Plano da evolução assinada (ou você escreve à mão); você revisa e compartilha',
+      'O paciente lê no portal e você vê quando foi lido; avaliação, notas privadas e diagnóstico nunca entram',
+      '"Como você está hoje?": humor e ansiedade de 1 a 5, até 3 emoções e uma nota curta, sem IA, em segundos',
+      'Na ficha, gráficos de humor e ansiedade de 14, 30 ou 90 dias ao lado das aplicações de PHQ-9 e GAD-7'
+    ],
+    tag: 'Portal do paciente'
   }
 ];
 
@@ -414,6 +427,11 @@ export const FAQS = [
     category: 'Prontuário & Documentos',
     question: 'Como fica o recibo para o Imposto de Renda (Receita Saúde)?',
     answer: 'Desde 2025 o recibo de saúde para o IR é emitido no Receita Saúde, no gov.br. O TerapiaInFoco não emite esse recibo por você, mas deixa o trabalho pronto: no Financeiro, a aba Receita Saúde lista os pagamentos do mês com data, valor, CPF de quem pagou e de quem foi atendido, para copiar campo a campo ou baixar em planilha, e você marca o que já lançou. O recibo para reembolso do plano de saúde continua saindo pela plataforma, com validação pública.'
+  },
+  {
+    category: 'Prontuário & Documentos',
+    question: 'O paciente vê o que escrevo no prontuário?',
+    answer: 'Não. O prontuário e as notas privadas ficam só com você. O paciente vê apenas o que você decide compartilhar: os combinados da sessão, que a IA pode sugerir a partir do Subjetivo e do Plano da evolução já assinada (sem a avaliação, sem diagnóstico, escalas ou medicação), e que você revisa, edita e envia. Ele lê no portal, e você vê quando foi lido.'
   },
   {
     category: 'Prontuário & Documentos',

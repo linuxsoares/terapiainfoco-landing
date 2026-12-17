@@ -15,7 +15,8 @@ import {
   Wallet,
   BookHeart,
   Receipt,
-  LifeBuoy
+  LifeBuoy,
+  HeartHandshake
 } from 'lucide-react';
 import { RFC_MODULES } from '../data/rfcData';
 
@@ -30,7 +31,8 @@ export const FeatureModules: React.FC = () => {
     <FileSpreadsheet className="w-5 h-5" />,
     <FileText className="w-5 h-5" />,
     <Wallet className="w-5 h-5" />,
-    <BookHeart className="w-5 h-5" />
+    <BookHeart className="w-5 h-5" />,
+    <HeartHandshake className="w-5 h-5" />
   ];
 
   return (
@@ -428,6 +430,45 @@ export const FeatureModules: React.FC = () => {
                     <p className="text-[11px] font-bold uppercase tracking-wider text-teal-300">Para o psicólogo · desde a última sessão</p>
                     <p className="text-slate-200">Relata ansiedade antes de reuniões e uso da respiração diafragmática com alívio parcial.</p>
                     <p className="text-slate-400 flex items-center gap-1"><LifeBuoy className="w-3.5 h-3.5" /> Sem sinais de crise no período</p>
+                  </div>
+                </div>
+              )}
+
+              {/* Module 9 Visual: Combinados da sessão e registro de humor */}
+              {selectedModule === 8 && (
+                <div className="bg-white rounded-2xl p-6 border border-slate-200 shadow-md space-y-4">
+                  <div className="flex items-center justify-between border-b border-slate-100 pb-3">
+                    <div className="flex items-center gap-2">
+                      <HeartHandshake className="w-4 h-4 text-teal-600" />
+                      <span className="text-sm font-bold text-slate-900">Meu Espaço · paciente</span>
+                    </div>
+                    <span className="text-xs text-emerald-700 font-semibold">Lido em 18/12, 08:12</span>
+                  </div>
+
+                  <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs space-y-1.5">
+                    <p className="text-[11px] font-bold uppercase tracking-wider text-teal-700">Combinados da sessão · 17/12</p>
+                    <p className="text-slate-800">• Anotar no diário de pensamentos as situações de reunião</p>
+                    <p className="text-slate-800">• Respiração diafragmática antes de dormir, 5 minutos</p>
+                    <p className="text-slate-800">• Na próxima sessão: crenças sobre perfeccionismo</p>
+                  </div>
+
+                  <div className="p-3.5 rounded-xl border border-slate-200 text-xs space-y-2.5">
+                    <p className="font-bold text-slate-900">Como você está hoje?</p>
+                    {[['Humor', 4], ['Ansiedade', 2]].map(([label, value]) => (
+                      <div key={label as string} className="flex items-center gap-2 sm:gap-3">
+                        <span className="w-[4.5rem] shrink-0 text-slate-500">{label}</span>
+                        <div className="flex gap-1 sm:gap-1.5">
+                          {[1, 2, 3, 4, 5].map((n) => (
+                            <span key={n} className={`w-5 h-5 sm:w-6 sm:h-6 rounded-full flex items-center justify-center text-[11px] font-bold ${n === value ? 'bg-teal-700 text-white' : 'bg-slate-100 text-slate-500'}`}>{n}</span>
+                          ))}
+                        </div>
+                      </div>
+                    ))}
+                    <div className="flex flex-wrap gap-1.5">
+                      {['Esperança', 'Cansaço'].map((e) => (
+                        <span key={e} className="px-2 py-0.5 rounded-full bg-teal-50 border border-teal-200 text-teal-800 text-[11px] font-semibold">{e}</span>
+                      ))}
+                    </div>
                   </div>
                 </div>
               )}

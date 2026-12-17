@@ -64,3 +64,19 @@ describe('Diário Guiado e Financeiro na landing', () => {
     for (let i = 0; i < RFC_MODULES.length; i++) expect(src).toContain(`selectedModule === ${i} &&`);
   });
 });
+
+describe('Resumo para o paciente e registro de humor na landing', () => {
+  const m = () => RFC_MODULES.find((x) => x.id === 'modulo-paciente');
+
+  it('resumo: IA sugere só a partir do Subjetivo e do Plano, você revisa e compartilha, o paciente lê', () => {
+    expect(m()).toBeDefined();
+    const all = `${m()!.description} ${m()!.highlights.join(' ')}`;
+    for (const fact of [/Combinados da sessão/, /Subjetivo e (o |do )?Plano/, /revis/, /lido/i]) expect(all).toMatch(fact);
+    expect(FAQS.some((f) => /paciente vê|paciente lê/i.test(f.question))).toBe(true);
+  });
+
+  it('registro de humor: sem IA, humor e ansiedade de 1 a 5, gráficos na ficha', () => {
+    const all = `${m()!.description} ${m()!.highlights.join(' ')}`;
+    for (const fact of [/Como você está hoje\?/, /1 a 5/, /sem IA/i, /gráfico/i, /PHQ-9|GAD-7/]) expect(all).toMatch(fact);
+  });
+});
