@@ -21,7 +21,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDemo, onExploreSimulator }) =>
   return (
     <section className="relative pt-28 pb-20 md:pt-32 md:pb-28 overflow-hidden bg-gradient-to-b from-teal-50/40 via-white to-slate-50/50">
       {/* Subtle Background Glows */}
-      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[450px] bg-gradient-to-tr from-teal-200/30 via-emerald-100/20 to-indigo-100/30 rounded-full blur-3xl pointer-events-none -z-10" />
+      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[450px] bg-gradient-to-tr from-teal-200/30 via-emerald-100/20 to-teal-100/30 rounded-full blur-3xl pointer-events-none -z-10" />
       <div className="absolute top-10 right-10 w-72 h-72 bg-teal-300/10 rounded-full blur-2xl pointer-events-none -z-10" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -103,7 +103,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDemo, onExploreSimulator }) =>
           <div className="lg:col-span-5 relative">
             
             {/* Ambient card aura */}
-            <div className="absolute -inset-1.5 bg-gradient-to-r from-teal-500/20 to-indigo-500/20 rounded-3xl blur-xl opacity-75" />
+            <div className="absolute -inset-1.5 bg-gradient-to-r from-teal-500/20 to-emerald-500/20 rounded-3xl blur-xl opacity-75" />
 
             {/* Main Interactive Card */}
             <div className="relative bg-white border border-slate-200/90 rounded-2xl shadow-2xl p-5 sm:p-6 space-y-4">

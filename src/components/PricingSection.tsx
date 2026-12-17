@@ -1,5 +1,5 @@
 import React from 'react';
-import { Check, Sparkles, ShieldCheck, ArrowRight } from 'lucide-react';
+import { Check, Tag, ShieldCheck, ArrowRight } from 'lucide-react';
 import { PRICING_EXTRA_SESSION, PRICING_INCLUDED, PRICING_PLANS } from '../data/rfcData';
 
 interface PricingProps {
@@ -14,7 +14,7 @@ export const PricingSection: React.FC<PricingProps> = ({ onOpenDemo }) => {
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-100 text-teal-800 text-xs font-semibold">
-            <Sparkles className="w-3.5 h-3.5 text-teal-600" />
+            <Tag className="w-3.5 h-3.5 text-teal-600" />
             <span>Investimento Transparente</span>
           </div>
 

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Check, X, ShieldAlert, Sparkles } from 'lucide-react';
+import { Check, X, ShieldAlert, BadgeCheck } from 'lucide-react';
 import { COMPARISON_DATA } from '../data/rfcData';
 
 export const ComparisonTable: React.FC = () => {
@@ -31,7 +31,7 @@ export const ComparisonTable: React.FC = () => {
                 <th className="py-4.5 px-6">Critério Técnico & Jurídico</th>
                 <th className="py-4.5 px-6 bg-teal-50 text-teal-900 text-center font-extrabold text-sm border-x border-teal-200/80">
                   <div className="flex items-center justify-center gap-1.5">
-                    <Sparkles className="w-4 h-4 text-teal-600" />
+                    <BadgeCheck className="w-4 h-4 text-teal-600" />
                     <span>TerapiaInFoco</span>
                   </div>
                 </th>

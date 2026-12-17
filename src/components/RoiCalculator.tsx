@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Clock, DollarSign, Sparkles, ArrowRight } from 'lucide-react';
+import { Clock, DollarSign, TrendingUp, ArrowRight } from 'lucide-react';
 
 interface RoiCalculatorProps {
   onOpenDemo: () => void;
@@ -122,7 +122,7 @@ export const RoiCalculator: React.FC<RoiCalculatorProps> = ({ onOpenDemo }) => {
             <div className="lg:col-span-6 bg-gradient-to-br from-slate-900 to-slate-950 text-white rounded-2xl p-6 sm:p-8 space-y-6 shadow-xl border border-slate-800">
               <div className="flex items-center justify-between border-b border-slate-800 pb-4">
                 <span className="text-xs font-bold text-teal-400 uppercase tracking-wider flex items-center gap-1.5">
-                  <Sparkles className="w-4 h-4 text-teal-400" />
+                  <TrendingUp className="w-4 h-4 text-teal-400" />
                   Seu Ganho Mensal Estimado
                 </span>
                 <span className="text-xs text-slate-400 font-mono">
