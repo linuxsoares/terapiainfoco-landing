@@ -180,7 +180,7 @@ export const PRIVACY_NOTICE: LegalDocument = {
     {
       heading: '9. Armazenamento no navegador',
       paragraphs: [
-        'Usamos apenas armazenamento local essencial: sessão de acesso, tema claro ou escuro e última tela aberta. Não usamos cookies de publicidade nem rastreadores de terceiros.'
+        'Usamos apenas armazenamento local essencial: sessão de acesso, tema claro ou escuro e última tela aberta. Não usamos cookies de publicidade. No site público (terapiainfoco.com.br), contamos visitas de forma agregada com o Cloudflare Web Analytics, sem cookies e sem identificar visitantes; o painel e o portal do paciente não têm essa medição.'
       ]
     },
     {
