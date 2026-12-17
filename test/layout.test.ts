@@ -24,3 +24,11 @@ describe('Faixas com rolagem horizontal', () => {
     expect(tabs).toMatch(/md:flex-wrap md:justify-center/);
   });
 });
+
+describe('Cabeçalho no celular de 320 px', () => {
+  it('logo, tema e menu cabem: espaços menores abaixo de sm', () => {
+    const nav = read('Navbar.tsx');
+    expect(nav).toContain('flex items-center justify-between gap-2 sm:gap-6');
+    expect(nav).toContain('flex items-center gap-2 sm:gap-3 group shrink-0');
+  });
+});

@@ -29,9 +29,9 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenDemo }) => {
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between gap-6">
+        <div className="flex items-center justify-between gap-2 sm:gap-6">
           {/* Logo */}
-          <a href="#" className="flex items-center gap-3 group shrink-0">
+          <a href="#" className="flex items-center gap-2 sm:gap-3 group shrink-0">
             <BrandMark className="w-10 h-10 group-hover:scale-105 transition-transform duration-200" />
             <div>
               <div className="flex items-center gap-2">
@@ -113,7 +113,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenDemo }) => {
           </div>
 
           {/* Tema no mobile (as ações de desktop ficam ocultas) */}
-          <ThemeToggle className="sm:hidden ml-auto mr-1" />
+          <ThemeToggle className="sm:hidden ml-auto" />
 
           {/* Mobile Menu Toggle */}
           <button
