@@ -192,6 +192,32 @@ export const RFC_MODULES = [
       'QR Code com verificação pública de integridade sem expor o prontuário sigiloso'
     ],
     tag: 'Resolução CFP 006/2019'
+  },
+  {
+    id: 'modulo-financeiro',
+    badge: 'Etapa 7 • Receber',
+    title: 'Financeiro do Consultório & Receita Saúde',
+    description: 'Saiba quem está devendo, emita o recibo que o paciente usa no reembolso do plano e feche o mês com os pagamentos prontos para lançar no Receita Saúde.',
+    highlights: [
+      'Contas a receber por paciente, com o maior saldo primeiro e quitação de todas as sessões em aberto de uma vez',
+      'Recibo de honorários para reembolso do convênio, com validação pública, que o paciente também encontra no portal',
+      'Receita Saúde: pagamentos do mês com CPF de quem pagou e de quem foi atendido, prontos para copiar ou baixar em planilha; a emissão continua no gov.br',
+      'Termo de honorários e prestação de serviços gerado para cada paciente'
+    ],
+    tag: 'Sem planilha paralela'
+  },
+  {
+    id: 'modulo-diario',
+    badge: 'Entre as sessões',
+    title: 'Diário Guiado com IA para o Paciente',
+    description: 'Um espaço opcional para o paciente registrar como está entre as sessões, com psicoeducação da IA. Você recebe um resumo do que ele escreveu desde a última sessão, para conferir com ele.',
+    highlights: [
+      'Opcional e só com o consentimento específico do próprio paciente, que pode revogar quando quiser',
+      'Aviso sempre visível de que não há acompanhamento em tempo real; em sinal de crise, mostra o CVV (188) e o SAMU (192) e alerta você',
+      'Resumo para o psicólogo desde a última sessão, que também entra nos pontos para retomar; você valida com o paciente antes do prontuário',
+      'Nome, CPF, telefones e e-mails saem do texto antes da IA; você recebe no máximo um aviso por dia, sem o conteúdo'
+    ],
+    tag: 'Opcional para o paciente'
   }
 ];
 
@@ -380,6 +406,16 @@ export const FAQS = [
     answer: 'Não. Em Pacientes, o botão "Importar CSV" traz até 200 pacientes por vez de uma planilha salva como CSV (Excel, Google Planilhas ou exportação do sistema anterior), com nome, e-mail, telefone, data de nascimento e CPF. Antes de importar você vê uma prévia com os erros de cada linha, quem já está cadastrado é pulado, e cada paciente recebe por e-mail o convite para criar a conta. Os dados são cifrados ao entrar. O consentimento para transcrição com IA continua sendo pedido a cada paciente. Para trazer prontuários antigos, a migração assistida é gratuita.'
   },
   {
+    category: 'Teleconsulta & Prática',
+    question: 'O Diário Guiado conversa com meu paciente no meu lugar?',
+    answer: 'Não. O Diário Guiado é um espaço opcional, que o próprio paciente ativa com um consentimento específico, para registrar como está entre as sessões; a IA responde com acolhimento e psicoeducação, sem diagnóstico nem conduta clínica, e o aviso de que não há acompanhamento em tempo real fica sempre visível. Em sinal de crise, o paciente vê o CVV (188) e o SAMU (192) e você recebe um alerta. Nome, CPF, telefones e e-mails saem do texto antes da IA. Você vê um resumo desde a última sessão, como insumo para conversar com o paciente, e decide o que vai para o prontuário.'
+  },
+  {
+    category: 'Prontuário & Documentos',
+    question: 'Como fica o recibo para o Imposto de Renda (Receita Saúde)?',
+    answer: 'Desde 2025 o recibo de saúde para o IR é emitido no Receita Saúde, no gov.br. O TerapiaInFoco não emite esse recibo por você, mas deixa o trabalho pronto: no Financeiro, a aba Receita Saúde lista os pagamentos do mês com data, valor, CPF de quem pagou e de quem foi atendido, para copiar campo a campo ou baixar em planilha, e você marca o que já lançou. O recibo para reembolso do plano de saúde continua saindo pela plataforma, com validação pública.'
+  },
+  {
     category: 'Prontuário & Documentos',
     question: 'Os documentos emitidos (atestados, declarações e laudos) são aceitos legalmente?',
     answer: 'Sim. Todos os documentos seguem rigorosamente a estrutura prevista na Resolução CFP nº 006/2019 e saem com assinatura eletrônica da plataforma; quem precisar de assinatura com certificado digital pode baixar o PDF e assiná-lo com o próprio certificado ICP-Brasil ou no assinador do gov.br. Cada documento gerado acompanha um QR Code criptográfico que permite a empresas, escolas ou juízos validarem a autenticidade e integridade do atestado sem expor os dados sigilosos do prontuário.'
@@ -394,6 +430,7 @@ export const PRICING_INCLUDED = [
   'Prontuário eletrônico imutável (CFP nº 001/2009)',
   'Atestados, laudos e declarações (CFP nº 006/2019) com validação por QR Code',
   'Portal do paciente e lembretes automáticos por e-mail',
+  'Financeiro: contas a receber, recibos para reembolso e relatório para o Receita Saúde',
   'Página pública na busca de psicólogos, sem comissão por sessão',
   'Prontuário e dados do paciente cifrados',
   'Sessões sem IA ilimitadas'
