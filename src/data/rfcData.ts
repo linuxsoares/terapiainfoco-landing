@@ -231,6 +231,19 @@ export const RFC_MODULES = [
       'Na ficha, gráficos de humor e ansiedade de 14, 30 ou 90 dias ao lado das aplicações de PHQ-9 e GAD-7'
     ],
     tag: 'Portal do paciente'
+  },
+  {
+    id: 'modulo-pagina',
+    badge: 'Ser encontrado',
+    title: 'Sua Página Pública & Agendamento Direto',
+    description: 'Uma página sua na busca de psicólogos, com o que o paciente precisa saber para decidir, e os horários livres da sua grade para ele marcar a primeira sessão, sem comissão por sessão.',
+    highlights: [
+      'CRP verificado, formação, abordagens, especialidades, público atendido e atendimento afirmativo',
+      'Valor da sessão, valor social, recibo para reembolso, formas de pagamento (Pix, cartão, transferência), site, Instagram e LinkedIn',
+      'Próximos horários livres da sua grade: o paciente pede a primeira sessão pela página e você aceita ou recusa',
+      'Divulgue com link, QR Code e texto pronto para a bio; veja a prévia antes de publicar; depoimentos só com autorização do paciente e iniciais'
+    ],
+    tag: 'Sem comissão'
   }
 ];
 
@@ -432,6 +445,11 @@ export const FAQS = [
     category: 'Prontuário & Documentos',
     question: 'O paciente vê o que escrevo no prontuário?',
     answer: 'Não. O prontuário e as notas privadas ficam só com você. O paciente vê apenas o que você decide compartilhar: os combinados da sessão, que a IA pode sugerir a partir do Subjetivo e do Plano da evolução já assinada (sem a avaliação, sem diagnóstico, escalas ou medicação), e que você revisa, edita e envia. Ele lê no portal, e você vê quando foi lido.'
+  },
+  {
+    category: 'Teleconsulta & Prática',
+    question: 'Como os pacientes me encontram pela plataforma?',
+    answer: 'Pela sua página pública. Depois que o seu CRP é verificado e você publica o perfil, ele aparece na busca de psicólogos, que filtra por abordagem, especialidade, valor, público atendido, atendimento afirmativo, valor social e recibo para reembolso. Na página, o paciente vê a sua formação, valores, formas de pagamento e redes, e pede a primeira sessão nos horários livres da sua grade; você aceita ou recusa. Não há comissão por sessão. Para divulgar fora da plataforma, você tem o link, um QR Code e um texto pronto para a bio do Instagram ou o WhatsApp.'
   },
   {
     category: 'Prontuário & Documentos',

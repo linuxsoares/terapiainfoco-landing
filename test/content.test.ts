@@ -80,3 +80,31 @@ describe('Resumo para o paciente e registro de humor na landing', () => {
     for (const fact of [/Como você está hoje\?/, /1 a 5/, /sem IA/i, /gráfico/i, /PHQ-9|GAD-7/]) expect(all).toMatch(fact);
   });
 });
+
+describe('Página pública do psicólogo na landing', () => {
+  const src = readFileSync(join(SRC, 'components/FeatureModules.tsx'), 'utf8');
+  const m = () => RFC_MODULES.find((x) => x.id === 'modulo-pagina');
+  const find = readFileSync(join(SRC, 'components/FindTherapistSection.tsx'), 'utf8');
+
+  it('módulo com o que a página tem no app, sem prometer métricas que o psicólogo não vê', () => {
+    expect(m()).toBeDefined();
+    const all = `${m()!.description} ${m()!.highlights.join(' ')}`;
+    for (const fact of [/CRP verificado/, /valor social/i, /formas de pagamento/i, /Instagram/, /sem comissão/i, /QR [Cc]ode/, /prévia/i])
+      expect(all).toMatch(fact);
+    expect(all).not.toMatch(/aberturas|visualizações|métricas/i);
+  });
+
+  it('depoimentos só de forma neutra: autorizados, com iniciais, sem exemplo no visual', () => {
+    expect(m()!.highlights.join(' ')).toMatch(/[Dd]epoimentos.*autoriza.*iniciais/);
+    const visual = src.slice(src.indexOf('selectedModule === 9 &&'));
+    expect(visual).not.toMatch(/[Dd]epoimento/);
+  });
+
+  it('busca cita os filtros novos', () => {
+    for (const f of [/público/, /reembolso/, /valor social/, /afirmativo/]) expect(find).toMatch(f);
+  });
+
+  it('FAQ: como os pacientes me encontram', () => {
+    expect(FAQS.some((f) => /pacientes me encontram/i.test(f.question))).toBe(true);
+  });
+});
