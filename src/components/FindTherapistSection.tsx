@@ -5,7 +5,7 @@ const STEPS = [
   {
     icon: Search,
     title: 'Busque',
-    text: 'Filtre por abordagem, especialidade e valor da sessão.'
+    text: 'Filtre por abordagem, especialidade, valor, público atendido, atendimento afirmativo, valor social e recibo para reembolso.'
   },
   {
     icon: BadgeCheck,

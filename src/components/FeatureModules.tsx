@@ -16,7 +16,11 @@ import {
   BookHeart,
   Receipt,
   LifeBuoy,
-  HeartHandshake
+  HeartHandshake,
+  UserRoundSearch,
+  BadgeCheck,
+  Globe,
+  Share2
 } from 'lucide-react';
 import { RFC_MODULES } from '../data/rfcData';
 
@@ -32,7 +36,8 @@ export const FeatureModules: React.FC = () => {
     <FileText className="w-5 h-5" />,
     <Wallet className="w-5 h-5" />,
     <BookHeart className="w-5 h-5" />,
-    <HeartHandshake className="w-5 h-5" />
+    <HeartHandshake className="w-5 h-5" />,
+    <UserRoundSearch className="w-5 h-5" />
   ];
 
   return (
@@ -469,6 +474,53 @@ export const FeatureModules: React.FC = () => {
                         <span key={e} className="px-2 py-0.5 rounded-full bg-teal-50 border border-teal-200 text-teal-800 text-[11px] font-semibold">{e}</span>
                       ))}
                     </div>
+                  </div>
+                </div>
+              )}
+
+              {/* Module 10 Visual: página pública do psicólogo */}
+              {selectedModule === 9 && (
+                <div className="bg-white rounded-2xl p-6 border border-slate-200 shadow-md space-y-4">
+                  <div className="flex items-center gap-3 border-b border-slate-100 pb-4">
+                    <div className="w-12 h-12 rounded-full bg-teal-100 text-teal-800 flex items-center justify-center font-bold shrink-0">AR</div>
+                    <div className="min-w-0">
+                      <p className="text-sm font-bold text-slate-900">Ana R. · Psicóloga</p>
+                      <p className="text-xs text-emerald-700 font-semibold flex items-center gap-1"><BadgeCheck className="w-3.5 h-3.5" /> CRP verificado</p>
+                      <p className="text-[11px] text-slate-500 flex items-center gap-1"><Globe className="w-3 h-3" /> site · Instagram · LinkedIn</p>
+                    </div>
+                  </div>
+
+                  <div className="flex flex-wrap gap-1.5 text-[11px] font-semibold">
+                    {['TCC', 'Ansiedade', 'Adultos', 'LGBTQIA+'].map((t) => (
+                      <span key={t} className="px-2 py-0.5 rounded-full bg-slate-100 text-slate-700">{t}</span>
+                    ))}
+                  </div>
+
+                  <div className="grid grid-cols-2 gap-2.5 text-xs">
+                    <div className="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                      <p className="text-slate-500">Sessão de 50 min</p>
+                      <p className="font-bold text-slate-900">R$ 180,00</p>
+                      <p className="text-teal-700 font-semibold">Valor social R$ 90,00</p>
+                    </div>
+                    <div className="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                      <p className="text-slate-500">Pagamento</p>
+                      <p className="font-semibold text-slate-800">Pix · Cartão</p>
+                      <p className="text-slate-600">Recibo para reembolso</p>
+                    </div>
+                  </div>
+
+                  <div className="text-xs space-y-2">
+                    <p className="font-bold text-slate-900">Próximos horários</p>
+                    <div className="flex flex-wrap gap-1.5">
+                      {['Ter 14:00', 'Ter 16:00', 'Qua 09:00', 'Qui 18:00'].map((h, i) => (
+                        <span key={h} className={`px-2.5 py-1 rounded-lg border text-[11px] font-semibold ${i === 0 ? 'bg-teal-700 border-teal-700 text-white' : 'border-teal-200 text-teal-800'}`}>{h}</span>
+                      ))}
+                    </div>
+                  </div>
+
+                  <div className="p-3 rounded-xl bg-teal-50 border border-teal-100 text-xs text-teal-900 flex items-center gap-2">
+                    <Share2 className="w-4 h-4 text-teal-600 shrink-0" />
+                    <span>Divulgue: link, QR Code e texto para a bio. Sem comissão por sessão.</span>
                   </div>
                 </div>
               )}
